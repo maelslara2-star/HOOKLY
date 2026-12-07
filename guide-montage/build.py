@@ -7,7 +7,7 @@ import subprocess
 import illustrations as I
 
 HERE = pathlib.Path(__file__).parent
-FOOT = '<div class="foot"><span>Le studio dans ta poche · Licence personnelle · Tous droits réservés</span><span class="pn"></span></div>'
+FOOT = '<div class="foot"><span>Montage express avec Claude · Breyn Digital · Licence personnelle</span><span class="pn"></span></div>'
 
 
 def kicker(num, label):
@@ -224,9 +224,24 @@ def phone_settings():
     return '''<div class="note"><h3>Les réglages de ton téléphone</h3><p>Nettoie l'objectif avec un tissu doux, active la grille de l'appareil photo, mets le mode « Ne pas déranger » et <b>verrouille la mise au point et la lumière</b> (appui long sur l'écran) pour que l'image ne change pas pendant la prise. Ne zoome jamais avec les doigts : rapproche-toi.</p></div>'''
 
 
+REL = {
+    "R": ["Zoom de tuto", "Pause + annotations", "Accéléré / ralenti", "B-roll", "Bulle de pensée", "Raccord sur le geste"],
+    "A": ["Écran vert", "Couleur isolée", "Le manège", "Le cube", "L'éventail", "La spirale", "Le tunnel"],
+}
+REL_LABEL = {"F": "✓ Fiable", "R": "Repères", "A": "Avancé"}
+
+
+def rel_of(name):
+    for k, names in REL.items():
+        if name in names:
+            return k
+    return "F"
+
+
 def tcard(i, t):
     fn, name, pour, desc, prompt = t
-    return (f'<div class="tcard">{fn()}<div><span class="for {pour}">{pour}</span>'
+    r = rel_of(name)
+    return (f'<div class="tcard">{fn()}<div><span class="for {pour}">{pour}</span><span class="rel {r}">{REL_LABEL[r]}</span>'
             f'<h3><span class="idx">{i:02d}</span>{name}</h3><p>{desc}</p></div>'
             f'<div class="tp"><b>À COPIER-COLLER</b>{prompt}</div></div>')
 
@@ -242,6 +257,7 @@ def types():
     <div class="card"><span class="tag" style="background:#E6EEF0">Faceless</span><p>Pour les vidéos sans visage.</p></div>
     <div class="card"><span class="tag">Les deux</span><p>Fonctionne quel que soit ton format.</p></div>
   </div>
+  <p style="font-size:9pt;margin:-1mm 0 4mm"><span class="rel F" style="margin:0 1mm 0 0">✓ Fiable</span> marche dès le premier essai · <span class="rel R" style="margin:0 1mm">Repères</span> donne-lui les moments ou les zones exacts · <span class="rel A" style="margin:0 1mm">Avancé</span> rendu plus long, à tester avec un aperçu court</p>
   <div class="tgrid">''' + "".join(T[0:2]) + '''</div>
   <div class="note" style="margin-top:5mm"><h3>Le bon dosage</h3><p>Trois ou quatre types par vidéo, pas plus. Un montage qui en fait trop fatigue autant qu'un montage trop plat.</p></div>''')
     for k in range(2, 26, 4):
