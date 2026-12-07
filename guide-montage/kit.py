@@ -203,7 +203,33 @@ INTRO_MD = """Toutes les phrases de **Montage express avec Claude**, rangées se
 
 **Mises à jour gratuites** : quand le kit s'enrichit (nouveaux effets, nouvelles ambiances), tu reçois la nouvelle version sans rien payer de plus.
 
-*Licence personnelle, non transférable. Kit indépendant, édité par Breyn Digital, non affilié à Anthropic ni à TikTok.*
+*Licence personnelle, non transférable : revente, partage et duplication interdits (détails dans « Ta licence », en fin de kit). Kit indépendant, édité par Breyn Digital, non affilié à Anthropic ni à TikTok.*
+"""
+
+
+LICENCE_MD = """
+---
+
+# Ta licence
+
+Tu as acheté ce kit pour toi. Voici ce que ta licence te permet, et ce qu'elle exclut.
+
+**Ce que tu peux faire**
+- Utiliser le kit sur tous tes appareils, et le dupliquer dans ton propre Notion pour ton usage personnel.
+- Copier ses phrases dans Claude pour monter tes propres vidéos, autant de fois que tu veux : c'est fait pour ça.
+- Publier et vendre les vidéos que tu montes grâce à lui.
+
+**Ce qui est interdit**
+- Revendre ce kit, en tout ou en partie, à n'importe quel prix.
+- Le donner, le prêter, l'offrir en bonus ou l'intégrer à un autre produit.
+- Le dupliquer pour créer un produit similaire : copier, recopier ou reformuler ses phrases, fiches ou hooks pour en faire un kit, un guide, une formation ou un modèle Notion.
+- Le partager en ligne : groupe, drive, site, réseau social ou messagerie, y compris le lien Notion.
+
+**Un exemplaire, une personne** : ta licence est personnelle et non transférable. Si quelqu'un veut l'utiliser, envoie-lui plutôt le lien de ma boutique.
+
+Les textes, phrases, fiches et mises en page de ce kit sont la propriété de Breyn Digital et sont protégés par le droit d'auteur. Toute revente, diffusion ou copie non autorisée peut entraîner des poursuites.
+
+*© 2026 Breyn Digital · Tous droits réservés.*
 """
 
 
@@ -236,6 +262,7 @@ def to_md():
             if meta:
                 out.append(f"\n{meta}\n")
             out.append(f"\n```text\n{it['p']}\n```\n")
+    out.append(LICENCE_MD)
     out.append("\n---\n\nUne idée de phrase à ajouter au kit ? Écris-moi sur TikTok : **Brenda|produit digitaux**.\n")
     return "".join(out)
 
@@ -288,6 +315,12 @@ h1.t .hl{background:linear-gradient(transparent 58%,var(--sun) 58%,var(--sun) 92
 .theme{font-size:14pt;font-weight:800;margin:6mm 0 2mm;break-after:avoid}
 .hooks{display:grid;grid-template-columns:1fr 1fr;gap:2.5mm}
 .hooks .p{font-size:8.2pt;padding:3mm 3.8mm;break-inside:avoid}
+.lic{display:grid;grid-template-columns:1fr 1fr;gap:5mm;margin-bottom:4mm}
+.lic>div{border:1.5px solid var(--ink);border-radius:12px;padding:4.5mm 5mm;box-shadow:3px 3px 0 var(--ink);background:#fff}
+.lic .no{box-shadow:3px 3px 0 var(--coral)}
+.lic h3{font-size:12pt;margin-bottom:2mm}
+.lic ul{padding-left:4.5mm;font-size:9.6pt}
+.lic li{margin-bottom:1.6mm}
 .end{break-before:page;text-align:center;padding-top:70mm}
 .end h1{font-size:30pt;font-weight:800;margin-bottom:5mm}
 .end h1 span{background:var(--sun);padding:0 3mm;border-radius:4px}
@@ -336,7 +369,7 @@ def to_html():
   <div class="note"><p><b>Les crochets [ ]</b> : remplace ce qu'ils contiennent par ton propre cas, puis supprime-les.</p>
   <p><b>Sur téléphone</b> : copie depuis la version Notion. Les phrases copiées d'un PDF gardent souvent des retours à la ligne cassés.</p>
   <p><b>Mises à jour gratuites</b> : quand le kit s'enrichit, tu reçois la nouvelle version sans rien payer de plus.</p></div>
-  <p class="m" style="font-size:8pt;color:#6A6266;margin-top:4mm">Licence personnelle, non transférable. Kit indépendant, édité par Breyn Digital, non affilié à Anthropic ni à TikTok.</p>
+  <p class="m" style="font-size:8pt;color:#6A6266;margin-top:4mm">Licence personnelle, non transférable : revente, partage et duplication interdits (détails page « Ta licence »). Kit indépendant, édité par Breyn Digital, non affilié à Anthropic ni à TikTok.</p>
 </section>"""]
     for n, title, intro, items in secs:
         is_b = n.startswith("B")
@@ -354,6 +387,21 @@ def to_html():
         parts += [item_html(it, k + 1) for k, it in enumerate(others)]
         parts.append("</section>")
         body.append("".join(parts))
+    body.append("""<section class="sec"><div class="kicker"><span class="num">©</span>Conditions d'utilisation</div>
+<h1 class="t">Ta <span class="hl">licence</span></h1>
+<p class="lead">Tu as acheté ce kit pour toi. Voici ce que ta licence te permet, et ce qu'elle exclut.</p>
+<div class="lic"><div><h3>Ce que tu peux faire</h3><ul>
+<li>Utiliser le kit sur tous tes appareils, et le dupliquer dans ton propre Notion pour ton usage personnel.</li>
+<li>Copier ses phrases dans Claude pour monter tes propres vidéos, autant de fois que tu veux : c'est fait pour ça.</li>
+<li>Publier et vendre les vidéos que tu montes grâce à lui.</li></ul></div>
+<div class="no"><h3>Ce qui est interdit</h3><ul>
+<li>Revendre ce kit, en tout ou en partie, à n'importe quel prix.</li>
+<li>Le donner, le prêter, l'offrir en bonus ou l'intégrer à un autre produit.</li>
+<li>Le dupliquer pour créer un produit similaire : copier, recopier ou reformuler ses phrases, fiches ou hooks pour en faire un kit, un guide, une formation ou un modèle Notion.</li>
+<li>Le partager en ligne : groupe, drive, site, réseau social ou messagerie, y compris le lien Notion.</li></ul></div></div>
+<div class="note"><p><b>Un exemplaire, une personne</b> : ta licence est personnelle et non transférable. Si quelqu'un veut l'utiliser, envoie-lui plutôt le lien de ma boutique.</p>
+<p>Les textes, phrases, fiches et mises en page de ce kit sont la propriété de Breyn Digital et sont protégés par le droit d'auteur. Toute revente, diffusion ou copie non autorisée peut entraîner des poursuites.</p></div>
+<p class="m" style="color:#6A6266;font-size:8.6pt">© 2026 Breyn Digital · Tous droits réservés.</p></section>""")
     body.append("""<section class="end"><h1>À toi de <span>monter.</span></h1>
 <p class="lead">Une idée de phrase à ajouter au kit ?<br>Écris-moi sur TikTok : <b>Brenda|produit digitaux</b>.</p>
 <p class="m" style="color:#6A6266">Brenda · Breyn Digital</p></section>""")

@@ -60,6 +60,8 @@ C'est fait pour toi : tu décris ce que tu veux avec des phrases simples, Claude
 *Comment je reçois le pack ?*
 Tout de suite après l'achat : le guide et le kit en PDF à télécharger, et le lien de la version Notion.
 
+**Licence :** usage personnel uniquement. Revente, partage et duplication du contenu interdits.
+
 **Bouton :** Je prends le pack
 
 ---
@@ -91,11 +93,15 @@ Toutes les phrases sont dans le guide, prêtes à copier.
 
 👉 **Tu veux aller encore plus vite ?** Le pack ajoute le kit copier-coller sur Notion (84 phrases rangées par situation, un bouton de copie sur chaque), 5 fiches d'ambiance dont mes styles Moka et Poudre, et 24 hooks. Pour seulement 10 € de plus pendant le lancement.
 
+**Licence :** usage personnel uniquement. Revente, partage et duplication du contenu interdits.
+
 **Bouton :** Je veux le guide
 
 ---
 
 ## Notes pour toi (à ne pas publier)
+
+- **Licence :** le guide et le kit ont chacun une page « Ta licence » (ce qui est permis, ce qui est interdit). Si Beacons propose un champ « conditions » ou « politique de remboursement », colle-y la ligne Licence ci-dessus.
 
 - **Livrer la version Notion :**
   1. Dans Notion sur ordinateur, clique sur « Importer », choisis « Texte et Markdown », puis sélectionne `kit-copier-coller.md`.

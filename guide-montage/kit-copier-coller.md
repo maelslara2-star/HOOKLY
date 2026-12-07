@@ -11,7 +11,7 @@ Toutes les phrases de **Montage express avec Claude**, rangées selon ce que tu 
 
 **Mises à jour gratuites** : quand le kit s'enrichit (nouveaux effets, nouvelles ambiances), tu reçois la nouvelle version sans rien payer de plus.
 
-*Licence personnelle, non transférable. Kit indépendant, édité par Breyn Digital, non affilié à Anthropic ni à TikTok.*
+*Licence personnelle, non transférable : revente, partage et duplication interdits (détails dans « Ta licence », en fin de kit). Kit indépendant, édité par Breyn Digital, non affilié à Anthropic ni à TikTok.*
 
 ## Sommaire
 
@@ -774,6 +774,29 @@ Pour ne plus jamais te demander quoi publier.
 ```text
 Je vends [ton produit] à [ton audience]. Propose-moi 7 idées de vidéos TikTok pour la semaine : pour chacune, un hook, le format (facecam, faceless ou texte à l'écran), 3 points à dire et l'appel à l'action. Varie les angles : conseil, coulisses, résultat, erreur, question fréquente.
 ```
+
+---
+
+# Ta licence
+
+Tu as acheté ce kit pour toi. Voici ce que ta licence te permet, et ce qu'elle exclut.
+
+**Ce que tu peux faire**
+- Utiliser le kit sur tous tes appareils, et le dupliquer dans ton propre Notion pour ton usage personnel.
+- Copier ses phrases dans Claude pour monter tes propres vidéos, autant de fois que tu veux : c'est fait pour ça.
+- Publier et vendre les vidéos que tu montes grâce à lui.
+
+**Ce qui est interdit**
+- Revendre ce kit, en tout ou en partie, à n'importe quel prix.
+- Le donner, le prêter, l'offrir en bonus ou l'intégrer à un autre produit.
+- Le dupliquer pour créer un produit similaire : copier, recopier ou reformuler ses phrases, fiches ou hooks pour en faire un kit, un guide, une formation ou un modèle Notion.
+- Le partager en ligne : groupe, drive, site, réseau social ou messagerie, y compris le lien Notion.
+
+**Un exemplaire, une personne** : ta licence est personnelle et non transférable. Si quelqu'un veut l'utiliser, envoie-lui plutôt le lien de ma boutique.
+
+Les textes, phrases, fiches et mises en page de ce kit sont la propriété de Breyn Digital et sont protégés par le droit d'auteur. Toute revente, diffusion ou copie non autorisée peut entraîner des poursuites.
+
+*© 2026 Breyn Digital · Tous droits réservés.*
 
 ---
 
