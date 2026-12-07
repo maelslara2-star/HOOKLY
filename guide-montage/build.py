@@ -261,12 +261,72 @@ def types():
     return out
 
 
+def carrousels():
+    import carrousels as C
+    K = lambda sub: kicker("Bonus", "Acte II · Créer · Les carrousels 3D" + sub)
+    T = [tcard(i + 1, t) for i, t in enumerate(C.STYLES)]
+    p1 = page(K("") + """
+  <h1>Les carrousels <span class="hl">en 3D</span></h1>
+  <p class="lead">Tes images tournent dans l'espace, comme sur un présentoir. Ce mouvement continu attire l'œil dès la première seconde, et il montre plusieurs visuels en un seul plan : tes produits, tes résultats, l'intérieur de ton guide.</p>
+  <h2>Comment Claude le fabrique</h2>
+  <p>Il n'y a pas de logiciel 3D derrière : Claude calcule, avec du code, la position et la perspective de chaque image pour chaque instant de la vidéo, puis assemble le tout. C'est pour ça qu'un carrousel prend un peu plus de temps qu'un montage classique, et qu'un aperçu court avant le rendu complet fait gagner beaucoup de temps.</p>
+  <h2>Ce que tu prépares</h2>
+  <div class="grid3">
+    <div class="card"><span class="tag">Les images</span><p>4 à 8 visuels nets, tous au même format. Plus ils sont grands, plus le rendu est propre.</p></div>
+    <div class="card"><span class="tag">Le fond</span><p>Une couleur unie de ta fiche de style. Un fond sombre fait ressortir la profondeur.</p></div>
+    <div class="card"><span class="tag">Le texte</span><p>Une phrase fixe au-dessus du carrousel. Elle ne tourne pas : elle doit rester lisible.</p></div>
+  </div>
+  <h2>Ce qui fait vendre</h2>
+  <div class="grid2">
+    <div class="card"><span class="tag">L'intérieur de ton produit</span><p>Les pages de ton guide ou de tes templates qui défilent en 3D : on voit ce qu'on achète.</p></div>
+    <div class="card"><span class="tag">Les retours clients</span><p>Des captures de messages et d'avis qui tournent l'une après l'autre : une preuve qui ne fait pas « liste ».</p></div>
+    <div class="card"><span class="tag">Ta collection</span><p>Tous tes produits dans un seul plan, avec le produit phare qui finit de face.</p></div>
+    <div class="card"><span class="tag">L'avant / après</span><p>La carte qui se retourne, ou deux faces d'un cube : le résultat se dévoile en un geste.</p></div>
+  </div>""")
+    p2 = page(K(" · Les 6 styles") + f'<div class="tgrid">{"".join(T[0:4])}</div>')
+    p3 = page(K(" · Les 6 styles") + f'<div class="tgrid">{"".join(T[4:6])}</div>' + """
+  <h2>Les réglages qui font la différence</h2>
+  <table>
+    <tr><th>Réglage</th><th>Ce qui marche</th></tr>
+    <tr><td>Vitesse</td><td>Un tour complet en 4 à 6 secondes. Plus vite, on n'a pas le temps de voir les images.</td></tr>
+    <tr><td>Temps d'arrêt</td><td>Une courte pause quand chaque image passe de face : c'est là qu'on la lit.</td></tr>
+    <tr><td>Profondeur</td><td>Une ombre au sol et des images du fond légèrement assombries donnent le relief.</td></tr>
+    <tr><td>Boucle</td><td>La dernière position rejoint la première : la vidéo tourne sans fin, et se revoit.</td></tr>
+    <tr><td>Fluidité</td><td>Si le mouvement saccade, demande ce carrousel en 60 images par seconde.</td></tr>
+  </table>""")
+    p4 = page(K(" · De A à Z") + """
+  <h1>Ton carrousel, <span class="hl">de A à Z</span></h1>
+  <p class="lead">Joins tes images dans une nouvelle conversation de ton projet, puis envoie ce message en remplaçant ce qui est entre crochets.</p>
+  <div class="prompt">Crée un carrousel 3D vertical (1080 × 1920) avec les <span class="f">[6]</span> images jointes,
+dans l'ordre où je les ai envoyées.
+Style : <span class="f">[manège / cube / carte qui se retourne / éventail / spirale / tunnel]</span>.
+Fond : <span class="f">[couleur de ma fiche de style]</span>, avec une ombre douce au sol.
+Texte fixe en haut, hors des zones cachées par TikTok : « <span class="f">[ta phrase]</span> ».
+Durée : <span class="f">[8]</span> secondes, en boucle parfaite (la fin rejoint le début).
+Mouvement fluide, avec une courte pause quand chaque image est de face.
+Garde les proportions de chaque image, sans les étirer.
+Commence par un aperçu de 3 secondes en qualité réduite. Quand je valide,
+lance le rendu complet.</div>
+  <h2>Si le résultat ne te plaît pas</h2>
+  <table>
+    <tr><th>Ce que tu vois</th><th>Ce que tu fais</th></tr>
+    <tr><td>Images floues</td><td>Renvoie des fichiers plus grands, au moins 1080 pixels de large.</td></tr>
+    <tr><td>Ça tourne trop vite</td><td>Donne la durée d'un tour complet : « un tour en 6 secondes ».</td></tr>
+    <tr><td>Images déformées</td><td>Rappelle : « garde les proportions d'origine, sans étirer ».</td></tr>
+    <tr><td>Mouvement saccadé</td><td>Demande le rendu en 60 images par seconde.</td></tr>
+    <tr><td>Rendu très long</td><td>Réduis le nombre d'images, ou valide d'abord un aperçu court.</td></tr>
+  </table>
+  <div class="dark"><h3>Où le placer dans ta vidéo</h3><p>En ouverture, il sert de hook visuel pendant que tu poses ta question. En fin de vidéo, il présente ton produit pendant ton appel à l'action. Évite le milieu : il couperait le fil de tes explications.</p></div>""")
+    return p1 + p2 + p3 + p4
+
+
 def main():
     src = (HERE / "guide.src.html").read_text()
     html = (src.replace("{{CHAPITRES_05_06_07}}", facecam() + faceless() + types())
             .replace("{{CHARTE_EXPRESS}}", charte_express())
             .replace("{{CHAPITRE_SON}}", chapitre_son())
-            .replace("{{DECODER}}", diagnostic() + decoder()))
+            .replace("{{DECODER}}", diagnostic() + decoder())
+            .replace("{{CARROUSELS}}", carrousels()))
     (HERE / "guide.html").write_text(html)
     subprocess.run(["node", str(HERE / "render.js")], check=True)
 
