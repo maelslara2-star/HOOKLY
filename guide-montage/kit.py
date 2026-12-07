@@ -1,5 +1,5 @@
 """Le kit copier-coller : toutes les phrases du guide, rangées par situation,
-plus les bonus. Produit kit-copier-coller.md (import Notion) et
+plus les bonus. Produit kit-copier-coller.md (texte brut) et
 kit-copier-coller.html, rendu en PDF par render_kit.js.
 
 À lancer après build.py (il relit le fichier texte exporté par le guide)."""
@@ -199,7 +199,7 @@ INTRO_MD = """Toutes les phrases de **Montage express avec Claude**, rangées se
 **Comment l'utiliser**
 - Repère ta situation dans le sommaire, copie la phrase avec le bouton de copie du bloc, colle-la dans Claude.
 - Remplace tout ce qui est entre crochets [ ] par ton propre cas, puis supprime les crochets.
-- Sur Notion : clique sur « Dupliquer » en haut à droite pour avoir le kit dans ton propre espace et y ajouter tes phrases.
+- Sur téléphone : utilise la page web du kit (lien reçu à l'achat), chaque phrase a son bouton « Copier ».
 
 **Mises à jour gratuites** : quand le kit s'enrichit (nouveaux effets, nouvelles ambiances), tu reçois la nouvelle version sans rien payer de plus.
 
@@ -215,7 +215,7 @@ LICENCE_MD = """
 Tu as acheté ce kit pour toi. Voici ce que ta licence te permet, et ce qu'elle exclut.
 
 **Ce que tu peux faire**
-- Utiliser le kit sur tous tes appareils, et le dupliquer dans ton propre Notion pour ton usage personnel.
+- Utiliser le kit et sa page web sur tous tes appareils, pour ton usage personnel.
 - Copier ses phrases dans Claude pour monter tes propres vidéos, autant de fois que tu veux : c'est fait pour ça.
 - Publier et vendre les vidéos que tu montes grâce à lui.
 
@@ -223,7 +223,7 @@ Tu as acheté ce kit pour toi. Voici ce que ta licence te permet, et ce qu'elle 
 - Revendre ce kit, en tout ou en partie, à n'importe quel prix.
 - Le donner, le prêter, l'offrir en bonus ou l'intégrer à un autre produit.
 - Le dupliquer pour créer un produit similaire : copier, recopier ou reformuler ses phrases, fiches ou hooks pour en faire un kit, un guide, une formation ou un modèle Notion.
-- Le partager en ligne : groupe, drive, site, réseau social ou messagerie, y compris le lien Notion.
+- Le partager en ligne : groupe, drive, site, réseau social ou messagerie, y compris le lien de la page web.
 
 **Un exemplaire, une personne** : ta licence est personnelle et non transférable. Si quelqu'un veut l'utiliser, envoie-lui plutôt le lien de ma boutique.
 
@@ -367,7 +367,7 @@ def to_html():
   <p class="lead">Ce kit accompagne le guide « Montage express avec Claude ». Le guide t'explique le pourquoi ; ici, tu vas droit à la phrase dont tu as besoin.</p>
   <div class="toc">{toc}</div>
   <div class="note"><p><b>Les crochets [ ]</b> : remplace ce qu'ils contiennent par ton propre cas, puis supprime-les.</p>
-  <p><b>Sur téléphone</b> : copie depuis la version Notion. Les phrases copiées d'un PDF gardent souvent des retours à la ligne cassés.</p>
+  <p><b>Sur téléphone</b> : copie depuis la page web du kit (lien reçu à l'achat), avec son bouton « Copier ». Les phrases copiées d'un PDF gardent souvent des retours à la ligne cassés.</p>
   <p><b>Mises à jour gratuites</b> : quand le kit s'enrichit, tu reçois la nouvelle version sans rien payer de plus.</p></div>
   <p class="m" style="font-size:8pt;color:#6A6266;margin-top:4mm">Licence personnelle, non transférable : revente, partage et duplication interdits (détails page « Ta licence »). Kit indépendant, édité par Breyn Digital, non affilié à Anthropic ni à TikTok.</p>
 </section>"""]
@@ -391,14 +391,14 @@ def to_html():
 <h1 class="t">Ta <span class="hl">licence</span></h1>
 <p class="lead">Tu as acheté ce kit pour toi. Voici ce que ta licence te permet, et ce qu'elle exclut.</p>
 <div class="lic"><div><h3>Ce que tu peux faire</h3><ul>
-<li>Utiliser le kit sur tous tes appareils, et le dupliquer dans ton propre Notion pour ton usage personnel.</li>
+<li>Utiliser le kit et sa page web sur tous tes appareils, pour ton usage personnel.</li>
 <li>Copier ses phrases dans Claude pour monter tes propres vidéos, autant de fois que tu veux : c'est fait pour ça.</li>
 <li>Publier et vendre les vidéos que tu montes grâce à lui.</li></ul></div>
 <div class="no"><h3>Ce qui est interdit</h3><ul>
 <li>Revendre ce kit, en tout ou en partie, à n'importe quel prix.</li>
 <li>Le donner, le prêter, l'offrir en bonus ou l'intégrer à un autre produit.</li>
 <li>Le dupliquer pour créer un produit similaire : copier, recopier ou reformuler ses phrases, fiches ou hooks pour en faire un kit, un guide, une formation ou un modèle Notion.</li>
-<li>Le partager en ligne : groupe, drive, site, réseau social ou messagerie, y compris le lien Notion.</li></ul></div></div>
+<li>Le partager en ligne : groupe, drive, site, réseau social ou messagerie, y compris le lien de la page web.</li></ul></div></div>
 <div class="note"><p><b>Un exemplaire, une personne</b> : ta licence est personnelle et non transférable. Si quelqu'un veut l'utiliser, envoie-lui plutôt le lien de ma boutique.</p>
 <p>Les textes, phrases, fiches et mises en page de ce kit sont la propriété de Breyn Digital et sont protégés par le droit d'auteur. Toute revente, diffusion ou copie non autorisée peut entraîner des poursuites.</p></div>
 <p class="m" style="color:#6A6266;font-size:8.6pt">© 2026 Breyn Digital · Tous droits réservés.</p></section>""")

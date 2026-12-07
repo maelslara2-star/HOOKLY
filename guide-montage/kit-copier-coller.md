@@ -7,7 +7,7 @@ Toutes les phrases de **Montage express avec Claude**, rangées selon ce que tu 
 **Comment l'utiliser**
 - Repère ta situation dans le sommaire, copie la phrase avec le bouton de copie du bloc, colle-la dans Claude.
 - Remplace tout ce qui est entre crochets [ ] par ton propre cas, puis supprime les crochets.
-- Sur Notion : clique sur « Dupliquer » en haut à droite pour avoir le kit dans ton propre espace et y ajouter tes phrases.
+- Sur téléphone : utilise la page web du kit (lien reçu à l'achat), chaque phrase a son bouton « Copier ».
 
 **Mises à jour gratuites** : quand le kit s'enrichit (nouveaux effets, nouvelles ambiances), tu reçois la nouvelle version sans rien payer de plus.
 
@@ -782,7 +782,7 @@ Je vends [ton produit] à [ton audience]. Propose-moi 7 idées de vidéos TikTok
 Tu as acheté ce kit pour toi. Voici ce que ta licence te permet, et ce qu'elle exclut.
 
 **Ce que tu peux faire**
-- Utiliser le kit sur tous tes appareils, et le dupliquer dans ton propre Notion pour ton usage personnel.
+- Utiliser le kit et sa page web sur tous tes appareils, pour ton usage personnel.
 - Copier ses phrases dans Claude pour monter tes propres vidéos, autant de fois que tu veux : c'est fait pour ça.
 - Publier et vendre les vidéos que tu montes grâce à lui.
 
@@ -790,7 +790,7 @@ Tu as acheté ce kit pour toi. Voici ce que ta licence te permet, et ce qu'elle 
 - Revendre ce kit, en tout ou en partie, à n'importe quel prix.
 - Le donner, le prêter, l'offrir en bonus ou l'intégrer à un autre produit.
 - Le dupliquer pour créer un produit similaire : copier, recopier ou reformuler ses phrases, fiches ou hooks pour en faire un kit, un guide, une formation ou un modèle Notion.
-- Le partager en ligne : groupe, drive, site, réseau social ou messagerie, y compris le lien Notion.
+- Le partager en ligne : groupe, drive, site, réseau social ou messagerie, y compris le lien de la page web.
 
 **Un exemplaire, une personne** : ta licence est personnelle et non transférable. Si quelqu'un veut l'utiliser, envoie-lui plutôt le lien de ma boutique.
 

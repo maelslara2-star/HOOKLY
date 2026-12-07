@@ -32,9 +32,9 @@ Moi, je monte toutes mes vidéos TikTok avec Claude, en facecam comme en faceles
 - Mes vraies vidéos faceless décortiquées, plan par plan
 - Les solutions quand un montage ne te plaît pas
 
-📋 **Le kit copier-coller** (version Notion + PDF)
+📋 **Le kit copier-coller** (page web + PDF)
 - 84 phrases prêtes à coller, rangées par situation : je prépare, je monte, je veux un effet, je crée un carrousel, je corrige, je m'inspire
-- Sur Notion, un bouton de copie sur chaque phrase : idéal sur téléphone
+- Sur sa page web, un bouton « Copier » sur chaque phrase et une recherche : idéal sur téléphone
 - **Bonus réservés au kit :**
   - 5 fiches d'ambiance complètes, dont mes deux styles : **Moka** et **Poudre**
   - 24 hooks prêts à adapter : produits digitaux, maman entrepreneure, business en ligne
@@ -52,13 +52,13 @@ Moi, je monte toutes mes vidéos TikTok avec Claude, en facecam comme en faceles
 Le montage utilise la création de fichiers de Claude : vérifie qu'elle est disponible sur ton offre. Pour monter régulièrement, un abonnement payant te donne plus de marge.
 
 *Ça marche sur téléphone ?*
-Oui pour l'envoi de tes fichiers et tes demandes. Le kit Notion est pensé pour copier facilement depuis ton téléphone.
+Oui pour l'envoi de tes fichiers et tes demandes. La page web du kit est pensée pour copier en un geste depuis ton téléphone.
 
 *Je n'y connais rien en montage.*
 C'est fait pour toi : tu décris ce que tu veux avec des phrases simples, Claude s'occupe de la technique.
 
 *Comment je reçois le pack ?*
-Tout de suite après l'achat : le guide et le kit en PDF à télécharger, et le lien de la version Notion.
+Tout de suite après l'achat : le guide et le kit en PDF à télécharger, et le lien de la page web du kit.
 
 **Licence :** usage personnel uniquement. Revente, partage et duplication du contenu interdits.
 
@@ -91,7 +91,7 @@ Le guide qui m'a fait gagner des heures chaque semaine. De ta vidéo brute à un
 
 Toutes les phrases sont dans le guide, prêtes à copier.
 
-👉 **Tu veux aller encore plus vite ?** Le pack ajoute le kit copier-coller sur Notion (84 phrases rangées par situation, un bouton de copie sur chaque), 5 fiches d'ambiance dont mes styles Moka et Poudre, et 24 hooks. Pour seulement 10 € de plus pendant le lancement.
+👉 **Tu veux aller encore plus vite ?** Le pack ajoute le kit copier-coller en page web (84 phrases rangées par situation, un bouton de copie sur chaque), 5 fiches d'ambiance dont mes styles Moka et Poudre, et 24 hooks. Pour seulement 10 € de plus pendant le lancement.
 
 **Licence :** usage personnel uniquement. Revente, partage et duplication du contenu interdits.
 
@@ -103,11 +103,11 @@ Toutes les phrases sont dans le guide, prêtes à copier.
 
 - **Licence :** le guide et le kit ont chacun une page « Ta licence » (ce qui est permis, ce qui est interdit). Si Beacons propose un champ « conditions » ou « politique de remboursement », colle-y la ligne Licence ci-dessus.
 
-- **Livrer la version Notion :**
-  1. Dans Notion sur ordinateur, clique sur « Importer », choisis « Texte et Markdown », puis sélectionne `kit-copier-coller.md`.
-  2. Clique sur « Partager », puis « Publier ». Active l'option qui autorise la duplication comme modèle.
-  3. Mets ce lien dans le message de livraison Beacons du pack, avec les deux PDF.
-- **Mises à jour gratuites :** promets-les seulement si tu peux les envoyer. Avec la page Notion, c'est automatique : tu modifies la page et tous les acheteurs voient la nouvelle version. Pour le PDF, renvoie un e-mail aux acheteurs depuis Beacons.
+- **Livrer la page web du kit :**
+  1. Ouvre la page « Le kit copier-coller » sur claude.ai et partage-la avec « toute personne disposant du lien » (bouton de partage de la page).
+  2. Copie ce lien public et mets-le dans le message de livraison Beacons du pack, avec les deux PDF.
+  3. Ne le mets jamais dans une page publique : seuls les acheteurs doivent le recevoir.
+- **Mises à jour gratuites :** promets-les seulement si tu peux les envoyer. Avec la page web, c'est automatique : tu modifies la page et tous les acheteurs voient la nouvelle version. Pour le PDF, renvoie un e-mail aux acheteurs depuis Beacons.
 - **Fin du lancement :** annonce une date limite (par exemple 7 jours), puis passe le pack à 39 €.
 - **Codes couleur Poudre :** dans la fiche, j'ai mis un rose poudré (#F4D6DC) et un fuchsia (#D6337F) estimés à partir de tes captures. Remplace-les par tes codes exacts si tu les as.
 - **Le guide seul** contient toujours toutes les phrases, ce qui le rend complet à 19 €. Le pack vend le confort (rangement, copie en un geste sur téléphone) et les bonus.
