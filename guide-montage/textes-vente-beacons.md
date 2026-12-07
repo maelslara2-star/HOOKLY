@@ -23,7 +23,7 @@ Moi, je monte toutes mes vidéos TikTok avec Claude, en facecam comme en faceles
 
 **Dans le pack :**
 
-📘 **Le guide « Montage express avec Claude »** (PDF, 40 pages)
+📘 **Le guide « Montage express avec Claude »** (PDF, 41 pages)
 - Ta première vidéo montée en 15 minutes, pas à pas
 - Ton espace de montage dans Claude, prêt à réutiliser à chaque vidéo
 - 26 types de montage illustrés, avec leur niveau de fiabilité
@@ -80,7 +80,7 @@ Monte tes vidéos TikTok avec Claude, en facecam ou en faceless, sans logiciel d
 
 Le guide qui m'a fait gagner des heures chaque semaine. De ta vidéo brute à une vidéo prête à publier, avec Claude.
 
-**Dans le guide (PDF, 40 pages) :**
+**Dans le guide (PDF, 41 pages) :**
 - Ta première vidéo montée en 15 minutes, pas à pas
 - Ton espace de montage dans Claude, prêt à réutiliser
 - 26 types de montage illustrés, avec la phrase à envoyer pour chacun
