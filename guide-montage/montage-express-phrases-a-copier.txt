@@ -4,7 +4,7 @@ Remplace ce qui est entre crochets [ ] par ton propre cas.
 Licence personnelle, non transférable.
 
 
-==== Le mode d'emploi de ton monteur (page 7) ====
+==== Le mode d'emploi de ton monteur (page 8) ====
 
 MODE D'EMPLOI · MONTAGE TIKTOK
 Rôle : tu montes mes vidéos TikTok verticales. Je t'envoie des fichiers bruts, tu me rends une vidéo terminée à télécharger. Explique-moi les choses simplement, sans jargon.
@@ -34,7 +34,7 @@ MA FICHE DE STYLE [colle ici ta fiche du chapitre 03]
 
 MES SIGNATURES ET COMBOS [à compléter au fil du temps : chapitres 07 et 11]
 
-==== Ta fiche de style (page 8) ====
+==== Ta fiche de style (page 9) ====
 
 Voici mon style visuel. Respecte-le dans chaque montage :
 
@@ -47,7 +47,7 @@ EFFETS AUTORISÉS : [ex : zoom léger sur les phrases clés, texte qui apparaît
 INTERDITS : [ex : transitions tournoyantes, emojis animés, plus de 2 couleurs à l'écran].
 FIN DE VIDÉO : [ex : écran final « Lien en bio » pendant 1,5 seconde].
 
-==== Pas envie de remplir ? Fais-toi interviewer (page 9) ====
+==== Pas envie de remplir ? Fais-toi interviewer (page 10) ====
 
 Joue le rôle de directeur artistique pour mes vidéos TikTok.
 Interviewe-moi en 6 questions maximum, une à la fois : qui est mon audience, ce que je vends, l'émotion que mes vidéos doivent laisser,
@@ -55,135 +55,135 @@ Interviewe-moi en 6 questions maximum, une à la fois : qui est mon audience, ce
 
 Ensuite, crée 2 images d'aperçu 1080×1920 très différentes (Style A et Style B) avec un titre et des sous-titres d'exemple. Quand j'ai choisi, rédige ma fiche de style complète au format du chapitre 03, prête à coller dans mon projet.
 
-==== Jump cut (page 15) ====
+==== Jump cut (page 16) ====
 
 Fais des jump cuts : coupe chaque silence de plus de 0,3 s et chaque phrase ratée.
 
-==== Zoom éclair (page 15) ====
+==== Zoom éclair (page 16) ====
 
 Resserre brusquement le cadre (environ 115 %) sur chaque phrase importante, puis reviens au plan large.
 
-==== Sous-titres karaoké (page 16) ====
+==== Sous-titres karaoké (page 17) ====
 
 Sous-titres de 1 à 3 mots, le mot prononcé surligné dans ma couleur d'accent.
 
-==== Mot géant (page 16) ====
+==== Mot géant (page 17) ====
 
 Fais surgir en très gros, au centre de l'écran, les mots : [mot 1], [mot 2], [chiffre], une demi-seconde chacun.
 
-==== Avant / après (page 16) ====
+==== Avant / après (page 17) ====
 
 Divise l'écran horizontalement : la vidéo 1 au-dessus avec « AVANT », la vidéo 2 en dessous avec « APRÈS ».
 
-==== Écran vert (page 16) ====
+==== Écran vert (page 17) ====
 
 Détoure-moi et place-moi en bas de l'écran, devant cette capture en arrière-plan.
 
-==== B-roll (page 17) ====
+==== B-roll (page 18) ====
 
 Pendant que je parle de [sujet], remplace l'image par ces plans B-roll, 2 s chacun.
 
-==== Image dans l'image (page 17) ====
+==== Image dans l'image (page 18) ====
 
 Mets mon enregistrement d'écran en plein cadre et ma facecam dans une bulle ronde, en bas à droite.
 
-==== Zoom de tuto (page 17) ====
+==== Zoom de tuto (page 18) ====
 
 Zoome sur la zone où je clique à chaque étape, puis dézoome. Ajoute « Étape 1, 2, 3… ».
 
-==== Cartes animées (page 17) ====
+==== Cartes animées (page 18) ====
 
 Sur ma voix off, crée une carte animée par idée clé, dans mes couleurs, qui glisse depuis le bas.
 
-==== Texte tapé en direct (page 18) ====
+==== Texte tapé en direct (page 19) ====
 
 Fais apparaître cette phrase comme si je la tapais au clavier en direct, mot clé surligné : « [ta phrase] ».
 
-==== Classement Top 3 (page 18) ====
+==== Classement Top 3 (page 19) ====
 
 Structure la vidéo en Top 3 : un grand numéro animé au début de chaque partie, le n° 1 en couleur d'accent.
 
-==== Trait de lecture (page 18) ====
+==== Trait de lecture (page 19) ====
 
 Trace tout en haut de l'écran un trait coloré qui se remplit de gauche à droite pendant toute la vidéo.
 
-==== Pause + annotations (page 18) ====
+==== Pause + annotations (page 19) ====
 
 À [0:12], fige l'image 1,5 s et entoure [la zone] avec une flèche dans ma couleur secondaire.
 
-==== Accéléré / ralenti (page 19) ====
+==== Accéléré / ralenti (page 20) ====
 
 Passe les gestes de [0:05] à [0:20] en accéléré ×4, et le moment de [0:22] au ralenti.
 
-==== Transition swipe (page 19) ====
+==== Transition swipe (page 20) ====
 
 Utilise une transition swipe rapide (0,3 s) uniquement entre les grandes parties de la vidéo.
 
-==== Vidéo + liste cochée (page 19) ====
+==== Vidéo + liste cochée (page 20) ====
 
 Place ma vidéo dans le tiers supérieur. En dessous, affiche ces points et coche chacun quand j'en parle : [point 1], [point 2], [point 3].
 
-==== Pile de photos (page 19) ====
+==== Pile de photos (page 20) ====
 
 Empile ces [4] images comme un paquet de cartes. Toutes les [2] secondes, celle du dessus part sur le côté et dévoile la suivante.
 
-==== Capture qui défile (page 20) ====
+==== Capture qui défile (page 21) ====
 
 Fais défiler lentement cette longue capture de haut en bas pendant [6] secondes, en gardant le texte net et lisible.
 
-==== Grille qui se remplit (page 20) ====
+==== Grille qui se remplit (page 21) ====
 
 Divise l'écran en 4 cases. Remplis-les une par une avec ces plans, au rythme de ma voix, puis montre la grille complète [1] seconde.
 
-==== Format cinéma (page 20) ====
+==== Format cinéma (page 21) ====
 
 Ajoute deux bandes sombres en haut et en bas pour un rendu cinéma, et écris « [titre] » dans la bande du haut.
 
-==== Anneau de score (page 20) ====
+==== Anneau de score (page 21) ====
 
 Affiche un anneau qui se remplit jusqu'à [80] % en [1] seconde, avec « [ton texte] » en dessous.
 
-==== Bulle de pensée (page 21) ====
+==== Bulle de pensée (page 22) ====
 
 À [0:04], fais apparaître au-dessus de ma tête une bulle de pensée avec « [ta pensée] », pendant [2] secondes.
 
-==== Glissement panoramique (page 21) ====
+==== Glissement panoramique (page 22) ====
 
 Sur cette photo, fais un glissement lent de gauche à droite pendant toute sa durée, recadré en vertical.
 
-==== Raccord sur le geste (page 21) ====
+==== Raccord sur le geste (page 22) ====
 
 Enchaîne le plan 1 et le plan 2 au moment exact où [ma main passe devant l'objectif], pour que le changement ne se voie pas.
 
-==== Couleur isolée (page 21) ====
+==== Couleur isolée (page 22) ====
 
 De [0:03] à [0:06], passe l'image en noir et blanc en ne gardant que la couleur [jaune] de mon produit.
 
-==== Le manège (page 24) ====
+==== Le manège (page 25) ====
 
 Crée un carrousel 3D en manège avec ces [6] images : elles tournent autour d'un axe vertical, un tour complet en [5] secondes, avec une pause d'une demi-seconde quand chaque image passe de face.
 
-==== Le cube (page 24) ====
+==== Le cube (page 25) ====
 
 Place ces [4] images sur les faces d'un cube en 3D. Fais-le pivoter d'un quart de tour à chaque fois que je dis [« ensuite »], avec une ombre douce au sol.
 
-==== La carte qui se retourne (page 24) ====
+==== La carte qui se retourne (page 25) ====
 
 Mets [l'image avant] sur le recto d'une carte et [l'image après] sur le verso. À [0:03], retourne la carte en 3D en [0,6] seconde.
 
-==== L'éventail (page 24) ====
+==== L'éventail (page 25) ====
 
 Présente ces [5] images en éventail 3D : celle du centre de face, les autres inclinées sur les côtés avec un léger reflet. Fais-les glisser vers la gauche toutes les [1,5] seconde.
 
-==== La spirale (page 25) ====
+==== La spirale (page 26) ====
 
 Fais monter ces [6] images le long d'une spirale 3D, en tournant lentement, pour finir sur [la dernière image] de face, en grand.
 
-==== Le tunnel (page 25) ====
+==== Le tunnel (page 26) ====
 
 Fais arriver ces [5] images du fond de l'écran vers moi, dans un effet de tunnel 3D, une toutes les [1] seconde, la dernière reste affichée.
 
-==== Ton carrousel, de A à Z (page 26) ====
+==== Ton carrousel, de A à Z (page 27) ====
 
 Crée un carrousel 3D vertical (1080 × 1920) avec les [6] images jointes, dans l'ordre où je les ai envoyées.
 Style : [manège / cube / carte qui se retourne / éventail / spirale / tunnel].
@@ -194,19 +194,19 @@ Mouvement fluide, avec une courte pause quand chaque image est de face.
 Garde les proportions de chaque image, sans les étirer.
 Commence par un aperçu de 3 secondes en qualité réduite. Quand je valide, lance le rendu complet.
 
-==== Nettoyer ta voix (page 29) ====
+==== Nettoyer ta voix (page 30) ====
 
 Avant le montage, nettoie ma voix : réduis le bruit de fond et le souffle, atténue les « s » qui sifflent, et mets le volume au niveau recommandé pour les réseaux sociaux, sans saturation. Dis-moi ce que tu as corrigé.
 
-==== La musique : deux options (page 29) ====
+==== La musique : deux options (page 30) ====
 
 Ajoute ce morceau en fond. Il doit rester nettement plus bas que ma voix, remonter légèrement quand je ne parle pas, et arriver puis partir progressivement.
 
-==== Les bruitages, créés pour toi (page 29) ====
+==== Les bruitages, créés pour toi (page 30) ====
 
 Crée toi-même des bruitages discrets, générés par code : un son bref et doux quand un mot apparaît en grand, un souffle léger sur les transitions. Maximum un bruitage toutes les 4 à 5 secondes.
 
-==== Modèle facecam (page 30) ====
+==== Modèle facecam (page 31) ====
 
 Monte cette vidéo facecam en suivant ma fiche de style.
 - Coupe les silences, les hésitations et les phrases ratées (garde la dernière version).
@@ -215,7 +215,7 @@ Monte cette vidéo facecam en suivant ma fiche de style.
 - Sous-titres au niveau du menton. Voici mon script pour l'orthographe : [colle ton script]
 - Durée visée : [ex : 30 à 45 secondes].
 
-==== Modèle faceless (plans + voix off) (page 30) ====
+==== Modèle faceless (plans + voix off) (page 31) ====
 
 Voici ma voix off et [nombre] plans filmés. Monte une vidéo faceless dans mon style.
 - Cale les plans sur la voix : un nouveau plan à chaque idée, 3 secondes maximum par plan.
@@ -223,12 +223,12 @@ Voici ma voix off et [nombre] plans filmés. Monte une vidéo faceless dans mon 
 - Hook à l'écran : « [ton hook] »
 - Sous-titres au centre, avec le texte de ce script : [colle ton script]
 
-==== Modèle « texte à l'écran » (page 30) ====
+==== Modèle « texte à l'écran » (page 31) ====
 
 Crée une vidéo verticale de [durée] secondes, sans tournage, avec ces phrases, une par écran : [phrase 1] / [phrase 2] / [phrase 3]…
 Chaque phrase apparaît mot par mot, reste lisible au moins 2 secondes. Fond et couleurs : ma fiche de style.
 
-==== Reproduis ce style (page 33) ====
+==== Reproduis ce style (page 34) ====
 
 Monte une vidéo faceless de [30] secondes avec ma voix off et les visuels joints.
 Fond : dégradé [moka foncé → beige] avec une grille fine et de petites étoiles qui scintillent.
@@ -241,45 +241,45 @@ Déroulé :
 25-30 s : l'appel à l'action « écris [MOT] en commentaire », avec une pluie de confettis.
 Bruitages discrets, générés par code, à chaque apparition de texte.
 
-==== Trois demandes bien formulées (page 34) ====
+==== Trois demandes bien formulées (page 35) ====
 
 - À 0:08, coupe la phrase qui commence par « en fait ».
 - Rends le zoom de 0:15 plus doux et plus lent.
 - Mets le mot « gratuit » en couleur d'accent à 0:21.
 
-==== Diagnostic : L'image est trop sombre (page 35) ====
+==== Diagnostic : L'image est trop sombre (page 36) ====
 
 Éclaircis légèrement la vidéo et ravive les couleurs, sans rendre la peau orange.
 
-==== Diagnostic : Le recadrage me coupe la tête (page 35) ====
+==== Diagnostic : Le recadrage me coupe la tête (page 36) ====
 
 Recadre en suivant mon visage, pour qu'il reste entier dans l'image du début à la fin.
 
-==== Diagnostic : Il y a trop d'effets (page 35) ====
+==== Diagnostic : Il y a trop d'effets (page 36) ====
 
 Retire la moitié des effets. Garde seulement ceux qui soulignent [le chiffre et le résultat].
 
-==== Diagnostic : La fin tombe d'un coup (page 35) ====
+==== Diagnostic : La fin tombe d'un coup (page 36) ====
 
 Termine plus en douceur : la dernière image reste [1] seconde, avec mon appel à l'action.
 
-==== Diagnostic : Un texte cache mon produit (page 35) ====
+==== Diagnostic : Un texte cache mon produit (page 36) ====
 
 À [0:09], déplace le texte pour qu'il ne recouvre plus le produit.
 
-==== Diagnostic : Les couleurs ne sont pas fidèles (page 35) ====
+==== Diagnostic : Les couleurs ne sont pas fidèles (page 36) ====
 
 Le [rose] de mon produit paraît [orange] : corrige la teinte pour coller à cette photo.
 
-==== Diagnostic : Ma voix baisse par moments (page 35) ====
+==== Diagnostic : Ma voix baisse par moments (page 36) ====
 
 Égalise ma voix : le passage de [0:15] à [0:20] est plus faible que le reste.
 
-==== Diagnostic : L'image saccade (page 35) ====
+==== Diagnostic : L'image saccade (page 36) ====
 
 La vidéo saccade vers [0:07] : vérifie la cadence et réexporte en 30 images par seconde.
 
-==== Les 5 questions à se poser (page 36) ====
+==== Les 5 questions à se poser (page 37) ====
 
 Voici une capture d'une vidéo qui m'a plu : [glisse ta capture ou décris la vidéo].
 Analyse-la selon 5 critères : rythme, texte, mouvement, son, structure.
