@@ -7,7 +7,7 @@ import subprocess
 import illustrations as I
 
 HERE = pathlib.Path(__file__).parent
-FOOT = '<div class="foot"><span>Le studio dans ta poche · Usage personnel · Reproduction et partage interdits</span><span class="pn"></span></div>'
+FOOT = '<div class="foot"><span>Le studio dans ta poche · Licence personnelle · Tous droits réservés</span><span class="pn"></span></div>'
 
 
 def kicker(num, label):
@@ -36,7 +36,7 @@ def facecam():
   <h2>Quatre formats qui marchent</h2>
   <div class="fmt">''' +
         fmt(I.karaoke(), "Face caméra", "Tu parles à l'objectif. Conseils, storytelling, avis.") +
-        fmt(I.green_screen(), "Écran vert", "Toi devant une capture ou un résultat. Idéal pour les preuves.") +
+        fmt(I.green_screen(), "Écran vert", "Toi devant une capture ou un résultat. Parfait pour les preuves.") +
         fmt(I.broll(), "Face + B-roll", "Ta tête, entrecoupée de plans d'illustration.") +
         fmt(comment_reply(), "Réponse à un commentaire", "Tu réponds en vidéo à une question reçue.") + '''
   </div>
@@ -52,7 +52,7 @@ def facecam():
       <li><b>Une seule prise.</b> Si tu te trompes, marque une pause et reprends la phrase entière. Claude gardera la bonne version.</li>
       <li><b>Une seconde de silence</b> au début et à la fin, pour des coupes propres.</li>
     </ul></div></div>
-  <h2>La recette de montage facecam</h2>
+  <h2>Le combo de montage facecam</h2>
   <p>Ces quatre types de montage (détaillés au chapitre 07) suffisent à rendre une vidéo parlée dynamique :</p>
   <div class="chips"><span>Jump cut</span><span>Zoom éclair</span><span>Sous-titres karaoké</span><span>Mot géant</span></div>
   ''' + phone_settings() + '''
@@ -83,20 +83,20 @@ def faceless():
   </ul>
   <h2>La voix off</h2>
   <p>Enregistre-la <b>séparément</b>, avec le dictaphone de ton téléphone, dans une petite pièce remplie de tissus (un dressing est parfait). Parle avec un peu plus d'énergie que d'habitude : le micro aplatit toujours la voix.</p>
-  <h2>La recette de montage faceless</h2>
+  <h2>Le combo de montage faceless</h2>
   <div class="chips"><span>Sous-titres karaoké</span><span>B-roll</span><span>Accéléré / ralenti</span><span>Zoom de tuto</span><span>Cartes animées</span></div>
   ''' + phone_settings())
     return a + b
 
 
 def style_ab():
-    a = I.phone(I.text(45, 40, "STYLE A", 7, I.SUN) + I.text(45, 70, "3 erreurs", 13, "#fff") + I.text(45, 86, "qui tuent", 13, "#fff")
-                + f'<rect x="14" y="92" width="62" height="17" rx="3" fill="{I.SUN}"/>' + I.text(45, 105, "tes vues", 13, I.INK)
+    a = I.phone(I.text(45, 40, "STYLE A", 7, I.SUN) + I.text(45, 70, "Mes 5", 13, "#fff") + I.text(45, 86, "outils", 13, "#fff")
+                + f'<rect x="14" y="92" width="62" height="17" rx="3" fill="{I.SUN}"/>' + I.text(45, 105, "préférés", 13, I.INK)
                 + f'<rect x="20" y="132" width="50" height="4" rx="2" fill="{I.SUN}"/>', bg=I.INK)
     b = I.phone(I.text(45, 40, "STYLE B", 7, I.CORAL)
-                + f'<text x="45" y="74" font-size="13" fill="{I.INK}" text-anchor="middle" font-family="Georgia,serif" font-style="italic">3 erreurs</text>'
-                + f'<text x="45" y="92" font-size="13" fill="{I.INK}" text-anchor="middle" font-family="Georgia,serif" font-style="italic">qui tuent</text>'
-                + f'<text x="45" y="110" font-size="13" fill="{I.CORAL}" text-anchor="middle" font-family="Georgia,serif" font-style="italic">tes vues</text>'
+                + f'<text x="45" y="74" font-size="13" fill="{I.INK}" text-anchor="middle" font-family="Georgia,serif" font-style="italic">Mes 5</text>'
+                + f'<text x="45" y="92" font-size="13" fill="{I.INK}" text-anchor="middle" font-family="Georgia,serif" font-style="italic">outils</text>'
+                + f'<text x="45" y="110" font-size="13" fill="{I.CORAL}" text-anchor="middle" font-family="Georgia,serif" font-style="italic">préférés</text>'
                 + f'<circle cx="45" cy="132" r="4" fill="{I.CORAL}"/>', bg="#F3EADF")
     return a, b
 
@@ -248,7 +248,7 @@ def types():
         out += page(kicker("07", lab) + f'<div class="tgrid">{"".join(T[k:k+4])}</div>')
     out += page(kicker("07", lab) + '''
   <h1>Les combinaisons <span class="hl">gagnantes</span></h1>
-  <p class="lead">Tu n'as pas besoin de tout connaître par cœur. Pars d'une de ces six recettes, puis ajuste selon ta vidéo.</p>
+  <p class="lead">Tu n'as pas besoin de tout connaître par cœur. Pars d'un de ces six combos, puis ajuste selon ta vidéo.</p>
   <div class="combo">
     <div class="card"><span class="tag">Conseil face caméra</span><p>Jump cut + zoom éclair + sous-titres karaoké + mot géant.</p></div>
     <div class="card"><span class="tag">Démo de produit</span><p>Hook avant / après + accéléré + B-roll + trait de lecture.</p></div>
@@ -257,7 +257,7 @@ def types():
     <div class="card"><span class="tag">Coulisses & quotidien</span><p>Format cinéma + glissement panoramique + raccord sur le geste.</p></div>
     <div class="card"><span class="tag">Preuve & résultats</span><p>Capture qui défile + anneau de score + couleur isolée sur le produit.</p></div>
   </div>
-  <div class="dark" style="margin-top:6mm"><h3>Crée ta propre recette</h3><p>Quand une combinaison marche bien sur une vidéo, donne-lui un nom et ajoute-la à ta fiche de style. La fois suivante, il te suffira d'écrire : <i>« Monte avec ma recette Coulisses. »</i></p></div>''')
+  <div class="dark" style="margin-top:6mm"><h3>Crée ton propre combo</h3><p>Quand une combinaison marche bien sur une vidéo, donne-lui un nom et ajoute-la à ta fiche de style. La fois suivante, il te suffira d'écrire : <i>« Monte avec mon combo Coulisses. »</i></p></div>''')
     return out
 
 
@@ -268,7 +268,7 @@ def carrousels():
     p1 = page(K("") + """
   <h1>Les carrousels <span class="hl">en 3D</span></h1>
   <p class="lead">Tes images tournent dans l'espace, comme sur un présentoir. Ce mouvement continu attire l'œil dès la première seconde, et il montre plusieurs visuels en un seul plan : tes produits, tes résultats, l'intérieur de ton guide.</p>
-  <h2>Comment Claude le fabrique</h2>
+  <h2>Ce qui se passe en coulisses</h2>
   <p>Il n'y a pas de logiciel 3D derrière : Claude calcule, avec du code, la position et la perspective de chaque image pour chaque instant de la vidéo, puis assemble le tout. C'est pour ça qu'un carrousel prend un peu plus de temps qu'un montage classique, et qu'un aperçu court avant le rendu complet fait gagner beaucoup de temps.</p>
   <h2>Ce que tu prépares</h2>
   <div class="grid3">

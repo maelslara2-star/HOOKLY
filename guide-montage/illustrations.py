@@ -402,7 +402,7 @@ TYPES = [
      "L'écran se divise en 4 cases qui se remplissent l'une après l'autre. Parfait pour montrer une série ou une collection.",
      "Divise l'écran en 4 cases. Remplis-les une par une avec ces plans, au rythme de ma voix, puis montre la grille complète [1] seconde."),
     (cinema, "Format cinéma", "Les deux",
-     "Deux bandes sombres en haut et en bas donnent une allure de film. Idéal pour un moment d'émotion ou un récit.",
+     "Deux bandes sombres en haut et en bas donnent une allure de film. Parfait pour un moment d'émotion ou un récit.",
      "Ajoute deux bandes sombres en haut et en bas pour un rendu cinéma, et écris « [titre] » dans la bande du haut."),
     (ring, "Anneau de score", "Les deux",
      "Un cercle se remplit jusqu'à un pourcentage. Une manière visuelle de montrer un résultat, toujours avec un vrai chiffre.",

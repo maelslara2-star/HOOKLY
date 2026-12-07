@@ -84,7 +84,7 @@ STYLES = [
      "Chaque face du cube porte une image. Il pivote d'un quart de tour à chaque idée : un rythme net, parfait pour une liste.",
      "Place ces [4] images sur les faces d'un cube en 3D. Fais-le pivoter d'un quart de tour à chaque fois que je dis [« ensuite »], avec une ombre douce au sol."),
     (flip, "La carte qui se retourne", "Faceless",
-     "Une carte pivote sur elle-même pour révéler son verso. L'effet idéal pour un avant / après ou une question et sa réponse.",
+     "Une carte pivote sur elle-même pour révéler son verso. Parfait pour un avant / après ou une question et sa réponse.",
      "Mets [l'image avant] sur le recto d'une carte et [l'image après] sur le verso. À [0:03], retourne la carte en 3D en [0,6] seconde."),
     (coverflow, "L'éventail", "Les deux",
      "L'image du centre est de face, ses voisines sont inclinées sur les côtés, avec un reflet au sol. Elles glissent l'une après l'autre.",
