@@ -1,12 +1,12 @@
 # Textes de vente Beacons · Breyn Digital
 
-Deux fiches produit. Mets **le pack en premier** dans ta boutique, avec le badge « Le plus choisi ».
+Deux fiches produit. Mets **le pack en premier** dans ta boutique, avec le badge « Le plus complet ».
 
 ---
 
 ## FICHE 1 · LE PACK (à afficher en premier)
 
-**Badge :** Le plus choisi
+**Badge :** Le plus complet
 
 **Titre du produit :**
 Pack Montage express : le guide + le kit copier-coller
