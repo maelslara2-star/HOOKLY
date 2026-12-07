@@ -55,6 +55,7 @@ def facecam():
   <h2>La recette de montage facecam</h2>
   <p>Ces quatre types de montage (détaillés au chapitre 07) suffisent à rendre une vidéo parlée dynamique :</p>
   <div class="chips"><span>Jump cut</span><span>Zoom punch-in</span><span>Sous-titres karaoké</span><span>Mots qui pop</span></div>
+  ''' + phone_settings() + '''
   <div class="note"><h3>Sous-titres et visage</h3><p>Demande toujours des sous-titres placés au niveau du menton : ils restent lisibles sans jamais cacher ton visage ni tes expressions.</p></div>''')
     return a + b
 
@@ -83,8 +84,125 @@ def faceless():
   <h2>La voix off</h2>
   <p>Enregistre-la <b>séparément</b>, avec le dictaphone de ton téléphone, dans une petite pièce remplie de tissus (un dressing est parfait). Parle avec un peu plus d'énergie que d'habitude : le micro aplatit toujours la voix.</p>
   <h2>La recette de montage faceless</h2>
-  <div class="chips"><span>Sous-titres karaoké</span><span>B-roll</span><span>Accéléré / ralenti</span><span>Zoom de tuto</span><span>Cartes animées</span></div>''')
+  <div class="chips"><span>Sous-titres karaoké</span><span>B-roll</span><span>Accéléré / ralenti</span><span>Zoom de tuto</span><span>Cartes animées</span></div>
+  ''' + phone_settings())
     return a + b
+
+
+def style_ab():
+    a = I.phone(I.text(45, 40, "STYLE A", 7, I.SUN) + I.text(45, 70, "3 erreurs", 13, "#fff") + I.text(45, 86, "qui tuent", 13, "#fff")
+                + f'<rect x="14" y="92" width="62" height="17" rx="3" fill="{I.SUN}"/>' + I.text(45, 105, "tes vues", 13, I.INK)
+                + f'<rect x="20" y="132" width="50" height="4" rx="2" fill="{I.SUN}"/>', bg=I.INK)
+    b = I.phone(I.text(45, 40, "STYLE B", 7, I.CORAL)
+                + f'<text x="45" y="74" font-size="13" fill="{I.INK}" text-anchor="middle" font-family="Georgia,serif" font-style="italic">3 erreurs</text>'
+                + f'<text x="45" y="92" font-size="13" fill="{I.INK}" text-anchor="middle" font-family="Georgia,serif" font-style="italic">qui tuent</text>'
+                + f'<text x="45" y="110" font-size="13" fill="{I.CORAL}" text-anchor="middle" font-family="Georgia,serif" font-style="italic">tes vues</text>'
+                + f'<circle cx="45" cy="132" r="4" fill="{I.CORAL}"/>', bg="#F3EADF")
+    return a, b
+
+
+def charte_express():
+    a, b = style_ab()
+    return page(kicker("03", "Acte I · Préparer · Option express") + f'''
+  <h1>Pas envie de remplir ? <span class="hl">Fais-toi interviewer</span></h1>
+  <p class="lead">Si tu ne sais pas encore quel style tu veux, inverse les rôles : c'est Claude qui te pose les questions, puis te propose deux styles à comparer. Tu n'as qu'à choisir.</p>
+  <div class="prompt">Joue le rôle de directeur artistique pour mes vidéos TikTok.
+Interviewe-moi en 6 questions maximum, une à la fois :
+qui est mon audience, ce que je vends, l'émotion que mes vidéos doivent laisser,
+2 comptes dont j'aime le style (pour l'ambiance, pas pour copier),
+ce que je déteste voir dans une vidéo, et si je montre mon visage.
+
+Ensuite, crée 2 images d'aperçu 1080×1920 très différentes (Style A et Style B)
+avec un titre et des sous-titres d'exemple. Quand j'ai choisi, rédige ma fiche
+de style complète au format du chapitre 03, prête à coller dans mon projet.</div>
+  <div class="illrow" style="grid-template-columns:62mm 1fr;margin-top:5mm">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:3mm">{a}{b}</div>
+    <div>
+      <h3>Ce que tu obtiens</h3>
+      <p>Deux directions visuelles concrètes, sur un vrai écran de téléphone. C'est beaucoup plus facile de dire « celui-là » que d'inventer un style à partir de rien.</p>
+      <h3 style="margin-top:4mm">Si aucun ne te plaît</h3>
+      <p>Mélange : <i>« Garde la police du style B, mais les couleurs du style A, et des sous-titres plus petits. »</i> Deux ou trois allers-retours suffisent.</p>
+    </div>
+  </div>
+  <div class="note"><h3>Mets ta fiche à jour tous les mois</h3><p>Ton style va évoluer avec ton compte. Une fois par mois, regarde tes 3 vidéos qui ont le mieux marché et demande à Claude ce qu'elles ont en commun. Ajoute-le à ta fiche.</p></div>''')
+
+
+def sound_layers():
+    def bars(y, hs, fill, x0=22, step=4.2, w=2.6):
+        return "".join(f'<rect x="{x0+i*step:.1f}" y="{y-h/2:.1f}" width="{w}" height="{h}" rx="1.2" fill="{fill}"/>' for i, h in enumerate(hs))
+    voice = [3, 8, 14, 10, 16, 6, 2, 2, 12, 15, 9, 13, 7, 3, 2, 2, 10, 14, 11, 6, 15, 9, 4, 2, 2, 2, 2, 2]
+    music = [10 if v <= 3 else 4 for v in voice]
+    sfx = ""
+    for x, label in [(48, "pop"), (92, "whoosh"), (118, "clic")]:
+        sfx += f'<circle cx="{x}" cy="108" r="4.5" fill="{I.CORAL}"/><text x="{x}" y="122" font-size="5" text-anchor="middle" fill="{I.INK}" font-family="Inter">{label}</text>'
+    lab = lambda y, t: f'<text x="0" y="{y+3}" font-size="7" font-weight="700" fill="{I.INK}" font-family="Inter">{t}</text>'
+    return (f'<svg viewBox="-2 0 150 135" width="100mm" style="display:block;margin:0 auto" xmlns="http://www.w3.org/2000/svg">'
+            f'<rect x="20" y="10" width="125" height="30" rx="6" fill="#fff" stroke="{I.INK}"/>' + lab(25, "") +
+            f'<rect x="20" y="52" width="125" height="30" rx="6" fill="#fff" stroke="{I.INK}"/>'
+            f'<rect x="20" y="97" width="125" height="30" rx="6" fill="#fff" stroke="{I.INK}"/>'
+            + bars(25, voice, I.INK) + bars(67, music, I.SUN) + sfx +
+            f'<text x="22" y="7" font-size="5" font-weight="700" fill="{I.MID}" font-family="Inter" letter-spacing=".4">1 · VOIX</text>'
+            f'<text x="22" y="49" font-size="5" font-weight="700" fill="{I.MID}" font-family="Inter" letter-spacing=".4">2 · MUSIQUE · baisse quand tu parles</text>'
+            f'<text x="22" y="94" font-size="5" font-weight="700" fill="{I.MID}" font-family="Inter" letter-spacing=".4">3 · BRUITAGES · ponctuels</text>'
+            "</svg>")
+
+
+def chapitre_son():
+    a = page(kicker("09", "Acte II · Créer") + f'''
+  <h1>Le son <span class="hl">de ta vidéo</span></h1>
+  <p class="lead">On croit qu'une vidéo se regarde. En réalité, elle s'écoute aussi : un son désagréable fait scroller plus vite qu'une image moyenne. Pense ton son en trois couches, de la plus importante à la moins importante.</p>
+  <div style="margin:3mm 0 4mm">{sound_layers()}</div>
+  <div class="grid3">
+    <div class="card"><span class="tag">1 · La voix</span><p>Elle passe toujours en premier. Claude peut réduire le souffle de fond et égaliser le volume entre le début et la fin.</p></div>
+    <div class="card"><span class="tag">2 · La musique</span><p>Elle installe l'ambiance, en fond. On doit la sentir sans jamais avoir à tendre l'oreille pour comprendre ta voix.</p></div>
+    <div class="card"><span class="tag">3 · Les bruitages</span><p>Ils ponctuent : un petit son quand un texte apparaît, un souffle sur une transition. Un par moment fort, pas plus.</p></div>
+  </div>
+  <div class="dark"><h3>Le test du casque</h3><p>Écoute toujours ta vidéo une fois au casque, une fois sur le haut-parleur du téléphone. Si un bruitage te fait sursauter au casque, il est trop fort.</p></div>''')
+    b = page(kicker("09", "Acte II · Créer · Le son (suite)") + '''
+  <h1>Musique <span class="hl">et bruitages</span></h1>
+
+  <h2 style="margin-top:2mm">Nettoyer ta voix</h2>
+  <div class="prompt">Avant le montage, nettoie ma voix : réduis le bruit de fond et le souffle,
+atténue les « s » qui sifflent, et mets le volume au niveau recommandé pour
+les réseaux sociaux, sans saturation. Dis-moi ce que tu as corrigé.</div>
+  <h2>La musique : deux options</h2>
+  <div class="grid2">
+    <div class="card"><span class="tag">Recommandée</span><p><b>Ajoute-la dans TikTok.</b> Demande à Claude une vidéo sans musique, puis choisis un son au moment de publier. C'est simple, sans risque de droits, et tu profites des sons du moment.</p></div>
+    <div class="card"><span class="tag">Dans le fichier</span><p><b>Fournis ta propre musique</b>, avec une licence qui autorise l'usage commercial. Jamais un titre connu téléchargé sur internet : ta vidéo pourrait être rendue muette.</p></div>
+  </div>
+  <div class="prompt">Ajoute ce morceau en fond. Il doit rester nettement plus bas que ma voix,
+remonter légèrement quand je ne parle pas, et démarrer et finir en fondu.</div>
+  <h2>Les bruitages, créés pour toi</h2>
+  <p>Claude peut fabriquer des petits sons simples directement avec du code : un « pop », un « clic », un souffle. Ils sont générés spécialement pour ta vidéo, donc aucune question de droits ne se pose.</p>
+  <div class="prompt">Crée toi-même des bruitages discrets, générés par code :
+un « pop » doux quand un mot apparaît en grand, un souffle léger sur
+les transitions. Maximum un bruitage toutes les 4 à 5 secondes.</div>''')
+    return a + b
+
+
+def decoder():
+    crit = [("Rythme", "Combien de coupes ? Toutes les combien de secondes ?"),
+            ("Texte", "Quelle taille, quelle place, comment il apparaît ?"),
+            ("Mouvement", "Zooms, transitions, plans fixes ou caméra qui bouge ?"),
+            ("Son", "Voix seule, musique, bruitages à quels moments ?"),
+            ("Structure", "Comment elle commence, se développe et se termine ?")]
+    cards = "".join(f'<div class="card"><span class="tag">{i+1:02d} · {t}</span><p>{d}</p></div>' for i, (t, d) in enumerate(crit))
+    return page(kicker("11", "Acte III · Monter · Bonus") + f'''
+  <h1>Décoder <span class="hl">une tendance</span></h1>
+  <p class="lead">Une vidéo t'a arrêtée dans ton scroll ? Ne cherche pas à la reproduire à l'identique. Décompose ce qui la rend efficace, puis applique ce mécanisme à ton propre style.</p>
+  <h2>Les 5 questions à se poser</h2>
+  <div class="grid3">{cards}<div class="card" style="background:var(--sun)"><span class="tag" style="background:#fff">Résultat</span><p>Un mécanisme réutilisable, à ton image.</p></div></div>
+  <div class="prompt" style="margin-top:6mm">Voici une capture d'une vidéo qui m'a plu : [glisse ta capture ou décris la vidéo].
+Analyse-la selon 5 critères : rythme, texte, mouvement, son, structure.
+Puis propose-moi comment appliquer ce mécanisme à ma prochaine vidéo, avec ma
+fiche de style, sans reprendre son texte, sa musique ni ses éléments visuels.
+Si je valide, résume-le en une ligne et ajoute-le à ma fiche, sous « Mes signatures ».</div>
+  <div class="note"><h3>Ta collection de signatures</h3><p>Chaque mécanisme validé s'ajoute à ta fiche de style. Au bout de quelques semaines, tu peux simplement écrire : <i>« Utilise ma signature n° 3 »</i>, et Claude sait exactement quoi faire.</p></div>
+  <div class="dark"><h3>S'inspirer, pas copier</h3><p>On reprend une façon de faire, jamais le contenu de quelqu'un d'autre. C'est aussi ce qui te rendra reconnaissable : personne n'aura exactement tes signatures.</p></div>''')
+
+
+def phone_settings():
+    return '''<div class="note"><h3>Les réglages de ton téléphone</h3><p>Nettoie l'objectif avec un tissu doux, active la grille de l'appareil photo, mets le mode « Ne pas déranger » et <b>verrouille la mise au point et la lumière</b> (appui long sur l'écran) pour que l'image ne change pas pendant la prise. Ne zoome jamais avec les doigts : rapproche-toi.</p></div>'''
 
 
 def tcard(i, t):
@@ -122,7 +240,10 @@ def types():
 
 def main():
     src = (HERE / "guide.src.html").read_text()
-    html = src.replace("{{CHAPITRES_05_06_07}}", facecam() + faceless() + types())
+    html = (src.replace("{{CHAPITRES_05_06_07}}", facecam() + faceless() + types())
+            .replace("{{CHARTE_EXPRESS}}", charte_express())
+            .replace("{{CHAPITRE_SON}}", chapitre_son())
+            .replace("{{DECODER}}", decoder()))
     (HERE / "guide.html").write_text(html)
     subprocess.run(["node", str(HERE / "render.js")], check=True)
 

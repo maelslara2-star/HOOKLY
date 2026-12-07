@@ -56,7 +56,7 @@ def caption_karaoke(y=118, words=("TROP", "FACILE"), hl=1):
     for i, (w, ww) in enumerate(zip(words, widths)):
         if i == hl:
             out += f'<rect x="{x}" y="{y-10}" width="{ww}" height="13" rx="3" fill="{SUN}"/>'
-        out += text(x + ww / 2, y, w, 8, INK if i == hl else "#fff",
+        out += text(x + ww / 2, y, w, 7, INK if i == hl else "#fff",
                      extra='' if i == hl else f'stroke="{INK}" stroke-width="2.2" paint-order="stroke"')
         x += ww + 3
     return out
