@@ -19,6 +19,7 @@ const fs = require('fs');
     document.querySelectorAll('.toc-row').forEach(row => {
       let n = row.querySelector('.n').textContent.trim();
       if (n === '★') n = 'Bonus';
+      if (n === 'Ex') n = 'Exemple';
       const idx = pages.findIndex(s => {
         const k = s.querySelector('.kicker .num');
         return k && k.textContent.trim() === n;

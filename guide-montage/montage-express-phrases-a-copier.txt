@@ -228,45 +228,58 @@ Voici ma voix off et [nombre] plans filmés. Monte une vidéo faceless dans mon 
 Crée une vidéo verticale de [durée] secondes, sans tournage, avec ces phrases, une par écran : [phrase 1] / [phrase 2] / [phrase 3]…
 Chaque phrase apparaît mot par mot, reste lisible au moins 2 secondes. Fond et couleurs : ma fiche de style.
 
-==== Trois demandes bien formulées (page 31) ====
+==== Reproduis ce style (page 33) ====
+
+Monte une vidéo faceless de [30] secondes avec ma voix off et les visuels joints.
+Fond : dégradé [moka foncé → beige] avec une grille fine et de petites étoiles qui scintillent.
+Titres sur deux niveaux : une courte phrase en italique à empattements, puis le mot clé en très grand, dans une police condensée.
+Sous-titres : 2 à 3 mots dans une étiquette sombre arrondie, au centre-bas, le mot prononcé en [couleur d'accent].
+Déroulé :
+0-5 s : le problème, « avant… [situation] », avec [un objet animé, ex. une horloge].
+5-15 s : ma solution, avec des étiquettes qui entrent une à une et la capture de [mon produit] dans un téléphone dessiné.
+15-25 s : le résultat, avec [ma photo] détourée sur fond clair.
+25-30 s : l'appel à l'action « écris [MOT] en commentaire », avec une pluie de confettis.
+Bruitages discrets, générés par code, à chaque apparition de texte.
+
+==== Trois demandes bien formulées (page 34) ====
 
 - À 0:08, coupe la phrase qui commence par « en fait ».
 - Rends le zoom de 0:15 plus doux et plus lent.
 - Mets le mot « gratuit » en couleur d'accent à 0:21.
 
-==== Diagnostic : L'image est trop sombre (page 32) ====
+==== Diagnostic : L'image est trop sombre (page 35) ====
 
 Éclaircis légèrement la vidéo et ravive les couleurs, sans rendre la peau orange.
 
-==== Diagnostic : Le recadrage me coupe la tête (page 32) ====
+==== Diagnostic : Le recadrage me coupe la tête (page 35) ====
 
 Recadre en suivant mon visage, pour qu'il reste entier dans l'image du début à la fin.
 
-==== Diagnostic : Il y a trop d'effets (page 32) ====
+==== Diagnostic : Il y a trop d'effets (page 35) ====
 
 Retire la moitié des effets. Garde seulement ceux qui soulignent [le chiffre et le résultat].
 
-==== Diagnostic : La fin tombe d'un coup (page 32) ====
+==== Diagnostic : La fin tombe d'un coup (page 35) ====
 
 Termine plus en douceur : la dernière image reste [1] seconde, avec mon appel à l'action.
 
-==== Diagnostic : Un texte cache mon produit (page 32) ====
+==== Diagnostic : Un texte cache mon produit (page 35) ====
 
 À [0:09], déplace le texte pour qu'il ne recouvre plus le produit.
 
-==== Diagnostic : Les couleurs ne sont pas fidèles (page 32) ====
+==== Diagnostic : Les couleurs ne sont pas fidèles (page 35) ====
 
 Le [rose] de mon produit paraît [orange] : corrige la teinte pour coller à cette photo.
 
-==== Diagnostic : Ma voix baisse par moments (page 32) ====
+==== Diagnostic : Ma voix baisse par moments (page 35) ====
 
 Égalise ma voix : le passage de [0:15] à [0:20] est plus faible que le reste.
 
-==== Diagnostic : L'image saccade (page 32) ====
+==== Diagnostic : L'image saccade (page 35) ====
 
 La vidéo saccade vers [0:07] : vérifie la cadence et réexporte en 30 images par seconde.
 
-==== Les 5 questions à se poser (page 33) ====
+==== Les 5 questions à se poser (page 36) ====
 
 Voici une capture d'une vidéo qui m'a plu : [glisse ta capture ou décris la vidéo].
 Analyse-la selon 5 critères : rythme, texte, mouvement, son, structure.

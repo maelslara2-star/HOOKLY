@@ -72,13 +72,13 @@
   .pills{display:flex;gap:3mm;flex-wrap:wrap}
   .pills span{border:1.5px solid var(--sun);color:var(--sun);border-radius:30px;padding:1.5mm 5mm;font-weight:600;font-size:9.5pt}
   /* toc */
-  .act{margin-bottom:5mm}
+  .act{margin-bottom:3.5mm}
   .act .acth{font-family:"Bricolage Grotesque";font-weight:800;font-size:11pt;display:flex;gap:3mm;align-items:center;margin-bottom:2mm}
   .act .acth span{background:var(--sun);border-radius:6px;padding:0 7px;font-size:8.5pt;letter-spacing:.08em}
-  .toc-row{display:grid;grid-template-columns:13mm 1fr auto;padding:1.35mm 0;border-bottom:1px solid var(--line);align-items:baseline}
+  .toc-row{display:grid;grid-template-columns:13mm 1fr auto;padding:.9mm 0;border-bottom:1px solid var(--line);align-items:baseline}
   .toc-row .n{font-family:"Bricolage Grotesque";font-weight:800;font-size:13pt}
   .toc-row .d{font-size:8pt;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-  .toc-row .t small{display:block;color:var(--muted);font-size:8.8pt}
+  .toc-row .t small{display:block;color:var(--muted);font-size:8.2pt;line-height:1.35}
   /* hooks */
   .hook{display:grid;grid-template-columns:8mm 1fr;gap:3mm;padding:2.6mm 0;border-bottom:1px solid var(--line)}
   .hook .n{font-family:"Bricolage Grotesque";font-weight:800;font-size:14pt;color:var(--coral);line-height:1.1}
@@ -121,6 +121,15 @@
   code{font-family:"JetBrains Mono",monospace;font-size:8.4pt;background:var(--sun-l);padding:0 3px;border-radius:3px}
   .rel{display:inline-block;font-size:6.6pt;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-radius:20px;padding:1px 6px;margin-left:1mm;border:1.2px solid var(--ink)}
   .rel.F{background:#DDF0E1}.rel.R{background:#fff}.rel.A{background:#FBE6DF}
+  .shots{display:flex;gap:4mm;margin:2mm 0 4mm}
+  .shots.two{gap:8mm;justify-content:center}
+  .shot{position:relative}
+  .shot img{width:100%;border-radius:10px;border:1.5px solid var(--ink);box-shadow:3px 3px 0 var(--ink);display:block}
+  .shot .tc{position:absolute;top:2mm;left:2mm;background:var(--ink);color:var(--sun);font-family:"JetBrains Mono",monospace;font-size:7.5pt;font-weight:600;padding:.4mm 2mm;border-radius:20px}
+  .shot h3{font-size:10pt;margin:3mm 0 1mm}
+  .shot p{font-size:8.4pt;line-height:1.4;margin:0;color:#3a3236}
+  .fiche{display:flex;flex-wrap:wrap;gap:2mm;margin:1mm 0 2mm}
+  .fiche span{font-size:8.4pt;background:#fff;border:1.3px solid var(--ink);border-radius:20px;padding:.8mm 3mm}
   .chips span{font-size:7.6pt;font-weight:600;border:1.3px solid var(--ink);border-radius:20px;padding:.5mm 2.6mm;background:var(--sun-l)}
 </style>
 </head>
@@ -183,6 +192,7 @@
   <div class="act">
     <div class="acth"><span>ACTE III</span>Monter et publier</div>
     <div class="toc-row"><span class="n">10</span><span class="t">Le message de montage<small>Mes trois modèles à copier-coller</small></span><span class="d">5 min / vidéo</span></div>
+    <div class="toc-row"><span class="n">Ex</span><span class="t">Deux vrais montages faceless<small>Mes vidéos décortiquées, et le message pour reproduire le style</small></span><span class="d">Exemples</span></div>
     <div class="toc-row"><span class="n">11</span><span class="t">Retoucher comme une pro<small>Le vocabulaire précis, et décoder une tendance</small></span><span class="d">À la demande</span></div>
     <div class="toc-row"><span class="n">12</span><span class="t">Avant de publier<small>Les vérifications et la zone de sécurité TikTok</small></span><span class="d">2 min</span></div>
     <div class="toc-row"><span class="n">+</span><span class="t">Dépannage<small>Quand ça ne se passe pas comme prévu</small></span><span class="d">Au besoin</span></div>
@@ -445,6 +455,8 @@ FIN DE VIDÉO : <span class="f">[ex : écran final « Lien en bio » pendant 1,5
 Chaque phrase apparaît mot par mot, reste lisible au moins 2 secondes. Fond et couleurs : ma fiche de style.</div>
   <div class="foot"><span>Montage express avec Claude · Breyn Digital · Licence personnelle</span><span class="pn"></span></div>
 </section>
+
+{{EXEMPLES}}
 
 <!-- ========== 11 ========== -->
 <section class="page">

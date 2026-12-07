@@ -336,13 +336,65 @@ lance le rendu complet.</div>
     return p1 + p2 + p3 + p4
 
 
+def exemples():
+    K = lambda sub: kicker("Exemple", "Acte III · Monter · Deux vrais montages" + sub)
+    def shot(img, tc, title, txt, w="40mm"):
+        return (f'<div class="shot" style="width:{w}"><img src="captures/{img}.jpg" alt=""><span class="tc">{tc}</span>'
+                f'<h3>{title}</h3><p>{txt}</p></div>')
+    p1 = page(K("") + """
+  <h1>Deux vrais montages, <span class="hl">de A à Z</span></h1>
+  <p class="lead">Voici deux vidéos faceless que j'ai montées avec Claude, avec cette méthode. Pour chaque moment clé : ce que tu vois, et le type de montage du chapitre 07 qui le produit.</p>
+  <h2 style="margin-top:3mm">Exemple 1 · « Dimanche soir »</h2>
+  <div class="shots">""" +
+      shot("moka_1_hook", "0:04", "Le hook", "Fond moka foncé, mot clé géant, horloge animée. Sous-titres karaoké en bas.") +
+      shot("moka_2_semaine", "0:12", "La solution", "Étiquettes jour par jour qui entrent une à une, capture de l'appli dans un téléphone.") +
+      shot("moka_3_resultat", "0:21", "Le résultat", "Photo détourée sur fond clair, étoiles et petit objet décoratif.") +
+      shot("moka_4_cta", "0:28", "L'appel à l'action", "« Écris HOOKLY en commentaire » en grand, pluie de confettis.") + """
+  </div>
+  <div class="fiche"><span><b>Durée</b> 29 s</span><span><b>Poids</b> 4,2 Mo</span><span><b>Palette</b> moka & beige, touche bordeaux #6B1E2B</span><span><b>Structure</b> avant → solution → résultat → action</span></div>
+  <h2>Les types de montage utilisés</h2>
+  <div class="chips"><span>Mot géant</span><span>Sous-titres karaoké</span><span>Vidéo + liste cochée</span><span>Capture dans un téléphone</span><span>Écran vert (détourage)</span><span>Bruitages générés par code</span></div>
+  <div class="note"><h3>Ce que montre cet exemple</h3><p>Aucun plan filmé : tout part d'une voix off, d'une photo et d'une capture d'appli. Le détourage de la photo, marqué « Avancé » au chapitre 07, a fonctionné ici. Teste-le toujours d'abord sur un aperçu court.</p></div>""")
+    p2 = page(K(" · suite") + """
+  <h2 style="margin-top:0">Exemple 2 · « Première vente »</h2>
+  <div class="shots two">""" +
+      shot("vente_1_hook", "0:06", "Le hook", "Question en deux niveaux (petite phrase en italique, puis « 1RE VENTE » en géant), pastille « chaque soir », téléphone vide « Nouveau post » : la page blanche, en image. Un personnage illustré réagit en bas.", "52mm") +
+      shot("vente_2_stop", "0:13", "La bascule", "Le message change de ton : « STOP », puis « arrête d'improviser ton contenu au jour le jour ». Les textes se croisent en fondu pour marquer le tournant.", "52mm") + """
+  </div>
+  <div class="fiche"><span><b>Durée</b> 34 s</span><span><b>Poids</b> 4,3 Mo</span><span><b>Palette</b> rose poudré, accent fuchsia</span><span><b>Structure</b> question → problème → bascule → solution</span></div>
+  <h2>Ce que ces deux montages ont en commun</h2>
+  <div class="grid2">
+    <div class="card"><span class="tag">Une fiche par série</span><p>Même mise en page, couleurs différentes : chaque série (moka, poudre) a sa propre fiche de style.</p></div>
+    <div class="card"><span class="tag">Titres sur deux niveaux</span><p>Une petite phrase en italique, puis le mot clé en très grand. On comprend le sujet en une seconde.</p></div>
+    <div class="card"><span class="tag">Sous-titres à place fixe</span><p>Toujours dans une étiquette sombre, au centre-bas, hors des zones cachées par TikTok.</p></div>
+    <div class="card"><span class="tag">Des fichiers légers</span><p>Environ 4 Mo pour 30 secondes : rapides à télécharger depuis Claude et à publier depuis le téléphone.</p></div>
+  </div>""")
+    p3 = page(K(" · Reproduis ce style") + """
+  <h1>Reproduis <span class="hl">ce style</span></h1>
+  <p class="lead">Ce message reprend la structure de l'exemple 1. Joins ta voix off et tes visuels (photo, capture de ton produit), puis remplace ce qui est entre crochets.</p>
+  <div class="prompt">Monte une vidéo faceless de <span class="f">[30]</span> secondes avec ma voix off et les visuels joints.
+Fond : dégradé <span class="f">[moka foncé → beige]</span> avec une grille fine et de petites étoiles qui scintillent.
+Titres sur deux niveaux : une courte phrase en italique à empattements, puis le mot clé en très grand, dans une police condensée.
+Sous-titres : 2 à 3 mots dans une étiquette sombre arrondie, au centre-bas, le mot prononcé en <span class="f">[couleur d'accent]</span>.
+Déroulé :
+0-5 s : le problème, « avant… <span class="f">[situation]</span> », avec <span class="f">[un objet animé, ex. une horloge]</span>.
+5-15 s : ma solution, avec des étiquettes qui entrent une à une et la capture de <span class="f">[mon produit]</span> dans un téléphone dessiné.
+15-25 s : le résultat, avec <span class="f">[ma photo]</span> détourée sur fond clair.
+25-30 s : l'appel à l'action « écris <span class="f">[MOT]</span> en commentaire », avec une pluie de confettis.
+Bruitages discrets, générés par code, à chaque apparition de texte.</div>
+  <div class="note"><h3>Une série, une fiche</h3><p>Quand un style te plaît, enregistre-le comme une fiche à part dans ton projet (« Fiche Moka », « Fiche Poudre »). Ensuite, il te suffit d'écrire : <i>« Monte cette vidéo avec ma fiche Moka. »</i> Tes séries restent reconnaissables, sans tout réexpliquer.</p></div>
+  <div class="dark"><h3>Ce que tu fournis, ce que Claude fait</h3><p>Tu fournis la voix off et les visuels : photos, illustrations, captures de ton produit. Claude s'occupe du reste : fond, animations, titres, sous-titres, bruitages et assemblage final.</p></div>""")
+    return p1 + p2 + p3
+
+
 def main():
     src = (HERE / "guide.src.html").read_text()
     html = (src.replace("{{CHAPITRES_05_06_07}}", facecam() + faceless() + types())
             .replace("{{CHARTE_EXPRESS}}", charte_express())
             .replace("{{CHAPITRE_SON}}", chapitre_son())
             .replace("{{DECODER}}", diagnostic() + decoder())
-            .replace("{{CARROUSELS}}", carrousels()))
+            .replace("{{CARROUSELS}}", carrousels())
+            .replace("{{EXEMPLES}}", exemples()))
     (HERE / "guide.html").write_text(html)
     subprocess.run(["node", str(HERE / "render.js")], check=True)
 

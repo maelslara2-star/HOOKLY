@@ -72,13 +72,13 @@
   .pills{display:flex;gap:3mm;flex-wrap:wrap}
   .pills span{border:1.5px solid var(--sun);color:var(--sun);border-radius:30px;padding:1.5mm 5mm;font-weight:600;font-size:9.5pt}
   /* toc */
-  .act{margin-bottom:5mm}
+  .act{margin-bottom:3.5mm}
   .act .acth{font-family:"Bricolage Grotesque";font-weight:800;font-size:11pt;display:flex;gap:3mm;align-items:center;margin-bottom:2mm}
   .act .acth span{background:var(--sun);border-radius:6px;padding:0 7px;font-size:8.5pt;letter-spacing:.08em}
-  .toc-row{display:grid;grid-template-columns:13mm 1fr auto;padding:1.35mm 0;border-bottom:1px solid var(--line);align-items:baseline}
+  .toc-row{display:grid;grid-template-columns:13mm 1fr auto;padding:.9mm 0;border-bottom:1px solid var(--line);align-items:baseline}
   .toc-row .n{font-family:"Bricolage Grotesque";font-weight:800;font-size:13pt}
   .toc-row .d{font-size:8pt;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-  .toc-row .t small{display:block;color:var(--muted);font-size:8.8pt}
+  .toc-row .t small{display:block;color:var(--muted);font-size:8.2pt;line-height:1.35}
   /* hooks */
   .hook{display:grid;grid-template-columns:8mm 1fr;gap:3mm;padding:2.6mm 0;border-bottom:1px solid var(--line)}
   .hook .n{font-family:"Bricolage Grotesque";font-weight:800;font-size:14pt;color:var(--coral);line-height:1.1}
@@ -121,6 +121,15 @@
   code{font-family:"JetBrains Mono",monospace;font-size:8.4pt;background:var(--sun-l);padding:0 3px;border-radius:3px}
   .rel{display:inline-block;font-size:6.6pt;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-radius:20px;padding:1px 6px;margin-left:1mm;border:1.2px solid var(--ink)}
   .rel.F{background:#DDF0E1}.rel.R{background:#fff}.rel.A{background:#FBE6DF}
+  .shots{display:flex;gap:4mm;margin:2mm 0 4mm}
+  .shots.two{gap:8mm;justify-content:center}
+  .shot{position:relative}
+  .shot img{width:100%;border-radius:10px;border:1.5px solid var(--ink);box-shadow:3px 3px 0 var(--ink);display:block}
+  .shot .tc{position:absolute;top:2mm;left:2mm;background:var(--ink);color:var(--sun);font-family:"JetBrains Mono",monospace;font-size:7.5pt;font-weight:600;padding:.4mm 2mm;border-radius:20px}
+  .shot h3{font-size:10pt;margin:3mm 0 1mm}
+  .shot p{font-size:8.4pt;line-height:1.4;margin:0;color:#3a3236}
+  .fiche{display:flex;flex-wrap:wrap;gap:2mm;margin:1mm 0 2mm}
+  .fiche span{font-size:8.4pt;background:#fff;border:1.3px solid var(--ink);border-radius:20px;padding:.8mm 3mm}
   .chips span{font-size:7.6pt;font-weight:600;border:1.3px solid var(--ink);border-radius:20px;padding:.5mm 2.6mm;background:var(--sun-l)}
 </style>
 </head>
@@ -183,6 +192,7 @@
   <div class="act">
     <div class="acth"><span>ACTE III</span>Monter et publier</div>
     <div class="toc-row"><span class="n">10</span><span class="t">Le message de montage<small>Mes trois modèles à copier-coller</small></span><span class="d">5 min / vidéo</span></div>
+    <div class="toc-row"><span class="n">Ex</span><span class="t">Deux vrais montages faceless<small>Mes vidéos décortiquées, et le message pour reproduire le style</small></span><span class="d">Exemples</span></div>
     <div class="toc-row"><span class="n">11</span><span class="t">Retoucher comme une pro<small>Le vocabulaire précis, et décoder une tendance</small></span><span class="d">À la demande</span></div>
     <div class="toc-row"><span class="n">12</span><span class="t">Avant de publier<small>Les vérifications et la zone de sécurité TikTok</small></span><span class="d">2 min</span></div>
     <div class="toc-row"><span class="n">+</span><span class="t">Dépannage<small>Quand ça ne se passe pas comme prévu</small></span><span class="d">Au besoin</span></div>
@@ -678,6 +688,54 @@ les transitions. Maximum un bruitage toutes les 4 à 5 secondes.</div>
 Chaque phrase apparaît mot par mot, reste lisible au moins 2 secondes. Fond et couleurs : ma fiche de style.</div>
   <div class="foot"><span>Montage express avec Claude · Breyn Digital · Licence personnelle</span><span class="pn"></span></div>
 </section>
+
+<section class="page">
+<div class="kicker"><span class="num">Exemple</span>Acte III · Monter · Deux vrais montages</div>
+  <h1>Deux vrais montages, <span class="hl">de A à Z</span></h1>
+  <p class="lead">Voici deux vidéos faceless que j'ai montées avec Claude, avec cette méthode. Pour chaque moment clé : ce que tu vois, et le type de montage du chapitre 07 qui le produit.</p>
+  <h2 style="margin-top:3mm">Exemple 1 · « Dimanche soir »</h2>
+  <div class="shots"><div class="shot" style="width:40mm"><img src="captures/moka_1_hook.jpg" alt=""><span class="tc">0:04</span><h3>Le hook</h3><p>Fond moka foncé, mot clé géant, horloge animée. Sous-titres karaoké en bas.</p></div><div class="shot" style="width:40mm"><img src="captures/moka_2_semaine.jpg" alt=""><span class="tc">0:12</span><h3>La solution</h3><p>Étiquettes jour par jour qui entrent une à une, capture de l'appli dans un téléphone.</p></div><div class="shot" style="width:40mm"><img src="captures/moka_3_resultat.jpg" alt=""><span class="tc">0:21</span><h3>Le résultat</h3><p>Photo détourée sur fond clair, étoiles et petit objet décoratif.</p></div><div class="shot" style="width:40mm"><img src="captures/moka_4_cta.jpg" alt=""><span class="tc">0:28</span><h3>L'appel à l'action</h3><p>« Écris HOOKLY en commentaire » en grand, pluie de confettis.</p></div>
+  </div>
+  <div class="fiche"><span><b>Durée</b> 29 s</span><span><b>Poids</b> 4,2 Mo</span><span><b>Palette</b> moka & beige, touche bordeaux #6B1E2B</span><span><b>Structure</b> avant → solution → résultat → action</span></div>
+  <h2>Les types de montage utilisés</h2>
+  <div class="chips"><span>Mot géant</span><span>Sous-titres karaoké</span><span>Vidéo + liste cochée</span><span>Capture dans un téléphone</span><span>Écran vert (détourage)</span><span>Bruitages générés par code</span></div>
+  <div class="note"><h3>Ce que montre cet exemple</h3><p>Aucun plan filmé : tout part d'une voix off, d'une photo et d'une capture d'appli. Le détourage de la photo, marqué « Avancé » au chapitre 07, a fonctionné ici. Teste-le toujours d'abord sur un aperçu court.</p></div>
+<div class="foot"><span>Montage express avec Claude · Breyn Digital · Licence personnelle</span><span class="pn"></span></div>
+</section>
+<section class="page">
+<div class="kicker"><span class="num">Exemple</span>Acte III · Monter · Deux vrais montages · suite</div>
+  <h2 style="margin-top:0">Exemple 2 · « Première vente »</h2>
+  <div class="shots two"><div class="shot" style="width:52mm"><img src="captures/vente_1_hook.jpg" alt=""><span class="tc">0:06</span><h3>Le hook</h3><p>Question en deux niveaux (petite phrase en italique, puis « 1RE VENTE » en géant), pastille « chaque soir », téléphone vide « Nouveau post » : la page blanche, en image. Un personnage illustré réagit en bas.</p></div><div class="shot" style="width:52mm"><img src="captures/vente_2_stop.jpg" alt=""><span class="tc">0:13</span><h3>La bascule</h3><p>Le message change de ton : « STOP », puis « arrête d'improviser ton contenu au jour le jour ». Les textes se croisent en fondu pour marquer le tournant.</p></div>
+  </div>
+  <div class="fiche"><span><b>Durée</b> 34 s</span><span><b>Poids</b> 4,3 Mo</span><span><b>Palette</b> rose poudré, accent fuchsia</span><span><b>Structure</b> question → problème → bascule → solution</span></div>
+  <h2>Ce que ces deux montages ont en commun</h2>
+  <div class="grid2">
+    <div class="card"><span class="tag">Une fiche par série</span><p>Même mise en page, couleurs différentes : chaque série (moka, poudre) a sa propre fiche de style.</p></div>
+    <div class="card"><span class="tag">Titres sur deux niveaux</span><p>Une petite phrase en italique, puis le mot clé en très grand. On comprend le sujet en une seconde.</p></div>
+    <div class="card"><span class="tag">Sous-titres à place fixe</span><p>Toujours dans une étiquette sombre, au centre-bas, hors des zones cachées par TikTok.</p></div>
+    <div class="card"><span class="tag">Des fichiers légers</span><p>Environ 4 Mo pour 30 secondes : rapides à télécharger depuis Claude et à publier depuis le téléphone.</p></div>
+  </div>
+<div class="foot"><span>Montage express avec Claude · Breyn Digital · Licence personnelle</span><span class="pn"></span></div>
+</section>
+<section class="page">
+<div class="kicker"><span class="num">Exemple</span>Acte III · Monter · Deux vrais montages · Reproduis ce style</div>
+  <h1>Reproduis <span class="hl">ce style</span></h1>
+  <p class="lead">Ce message reprend la structure de l'exemple 1. Joins ta voix off et tes visuels (photo, capture de ton produit), puis remplace ce qui est entre crochets.</p>
+  <div class="prompt">Monte une vidéo faceless de <span class="f">[30]</span> secondes avec ma voix off et les visuels joints.
+Fond : dégradé <span class="f">[moka foncé → beige]</span> avec une grille fine et de petites étoiles qui scintillent.
+Titres sur deux niveaux : une courte phrase en italique à empattements, puis le mot clé en très grand, dans une police condensée.
+Sous-titres : 2 à 3 mots dans une étiquette sombre arrondie, au centre-bas, le mot prononcé en <span class="f">[couleur d'accent]</span>.
+Déroulé :
+0-5 s : le problème, « avant… <span class="f">[situation]</span> », avec <span class="f">[un objet animé, ex. une horloge]</span>.
+5-15 s : ma solution, avec des étiquettes qui entrent une à une et la capture de <span class="f">[mon produit]</span> dans un téléphone dessiné.
+15-25 s : le résultat, avec <span class="f">[ma photo]</span> détourée sur fond clair.
+25-30 s : l'appel à l'action « écris <span class="f">[MOT]</span> en commentaire », avec une pluie de confettis.
+Bruitages discrets, générés par code, à chaque apparition de texte.</div>
+  <div class="note"><h3>Une série, une fiche</h3><p>Quand un style te plaît, enregistre-le comme une fiche à part dans ton projet (« Fiche Moka », « Fiche Poudre »). Ensuite, il te suffit d'écrire : <i>« Monte cette vidéo avec ma fiche Moka. »</i> Tes séries restent reconnaissables, sans tout réexpliquer.</p></div>
+  <div class="dark"><h3>Ce que tu fournis, ce que Claude fait</h3><p>Tu fournis la voix off et les visuels : photos, illustrations, captures de ton produit. Claude s'occupe du reste : fond, animations, titres, sous-titres, bruitages et assemblage final.</p></div>
+<div class="foot"><span>Montage express avec Claude · Breyn Digital · Licence personnelle</span><span class="pn"></span></div>
+</section>
+
 
 <!-- ========== 11 ========== -->
 <section class="page">
