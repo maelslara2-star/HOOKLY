@@ -320,7 +320,7 @@ def to_html():
     total = sum(len(s[3]) for s in secs)
     body = [f"""
 <section class="cover">
-  <div class="top"><span>Breyn Digital</span><span>{VERSION}</span></div>
+  <div class="top"><span>Breyn Digital</span><span>Kit · {VERSION}</span></div>
   <div>
     <div class="clip"><i></i><i></i><i></i></div>
     <h1>Le kit<br><span>copier-<br>coller.</span></h1>
