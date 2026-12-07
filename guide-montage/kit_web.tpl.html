@@ -11,13 +11,13 @@
 /* VOICE: chaleureux et pratique, la voix de Brenda, tutoiement.
    IDEA: un classeur de fiches à détacher : chaque phrase est une fiche noire qu'on copie d'un geste.
    PICTURE: l'en-tête montre une fiche-exemple avec son bouton Copier, comme sur la vignette Beacons.
-   COLOUR and TYPE: branding Crème de Breyn Digital : crème, encre, jaune soleil, corail ; Fraunces + Inter + JetBrains Mono.
+   COLOUR and TYPE: fond papier du guide (#FBF8F2) en permanence, branding Crème de Breyn Digital : crème, encre, jaune soleil, corail ; Fraunces + Inter + JetBrains Mono.
    LAYOUT: une colonne lisible sur téléphone, onglets de situations défilants, sections empilées. */
-:root{color-scheme:light dark;
-  --bg:light-dark(#FBF8F2,#17130F);--card:light-dark(#fff,#221C17);--ink:light-dark(#161215,#F4EEE6);
-  --muted:light-dark(#6A6266,#B4AAA2);--line:light-dark(#E6DFD3,#3A3029);--sun:#E9B949;--sunl:light-dark(#FBF0D3,#3A2F17);
-  --coral:#E0603F;--code:#161215;--codeink:#F4EEE6;--shadow:light-dark(#161215,#000)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;
+  --bg:#FBF8F2;--card:#fff;--ink:#161215;
+  --muted:#6A6266;--line:#E6DFD3;--sun:#E9B949;--sunl:#FBF0D3;
+  --coral:#E0603F;--code:#161215;--codeink:#F4EEE6;--shadow:#161215}
+:root[data-theme]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Fraunces,Georgia,serif;letter-spacing:-.02em;margin:0;text-wrap:balance}
