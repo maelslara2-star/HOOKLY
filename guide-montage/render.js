@@ -1,5 +1,5 @@
 // Rend guide.html en PDF, ajoute les numéros de page cliquables au sommaire
-// et exporte le fichier compagnon de toutes les phrases à copier.
+// et exporte toutes les phrases à copier (source du kit copier-coller).
 const { chromium } = require('playwright');
 const fs = require('fs');
 

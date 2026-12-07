@@ -1,0 +1,107 @@
+# Textes de vente Beacons · Breyn Digital
+
+Deux fiches produit. Mets **le pack en premier** dans ta boutique, avec le badge « Le plus choisi ».
+
+---
+
+## FICHE 1 · LE PACK (à afficher en premier)
+
+**Badge :** Le plus choisi
+
+**Titre du produit :**
+Pack Montage express : le guide + le kit copier-coller
+
+**Prix :** 39 € · **Prix de lancement : 29 €**
+
+**Sous-titre (1 ligne) :**
+Le guide pour comprendre, le kit pour aller vite : tu copies, tu colles, Claude monte ta vidéo.
+
+**Description :**
+
+Tu filmes, puis tu bloques au montage ?
+Moi, je monte toutes mes vidéos TikTok avec Claude, en facecam comme en faceless, sans logiciel de montage. Ce pack te donne ma méthode complète et toutes les phrases que j'utilise.
+
+**Dans le pack :**
+
+📘 **Le guide « Montage express avec Claude »** (PDF, 40 pages)
+- Ta première vidéo montée en 15 minutes, pas à pas
+- Ton espace de montage dans Claude, prêt à réutiliser à chaque vidéo
+- 26 types de montage illustrés, avec leur niveau de fiabilité
+- Les carrousels 3D : 6 styles expliqués
+- Le son : nettoyer ta voix, la musique, les bruitages
+- Mes vraies vidéos faceless décortiquées, plan par plan
+- Les solutions quand un montage ne te plaît pas
+
+📋 **Le kit copier-coller** (version Notion + PDF)
+- 84 phrases prêtes à coller, rangées par situation : je prépare, je monte, je veux un effet, je crée un carrousel, je corrige, je m'inspire
+- Sur Notion, un bouton de copie sur chaque phrase : idéal sur téléphone
+- **Bonus réservés au kit :**
+  - 5 fiches d'ambiance complètes, dont mes deux styles : **Moka** et **Poudre**
+  - 24 hooks prêts à adapter : produits digitaux, maman entrepreneure, business en ligne
+  - La phrase qui te prépare 7 idées de vidéos pour ta semaine
+- Mises à jour gratuites : quand le kit s'enrichit, tu reçois la nouvelle version
+
+**C'est pour toi si :**
+- tu crées du contenu pour vendre, mais le montage te prend tes soirées
+- tu veux publier en faceless ou en facecam, sans apprendre un logiciel
+- tu veux un style reconnaissable, vidéo après vidéo
+
+**Questions fréquentes**
+
+*Faut-il un abonnement payant à Claude ?*
+Le montage utilise la création de fichiers de Claude : vérifie qu'elle est disponible sur ton offre. Pour monter régulièrement, un abonnement payant te donne plus de marge.
+
+*Ça marche sur téléphone ?*
+Oui pour l'envoi de tes fichiers et tes demandes. Le kit Notion est pensé pour copier facilement depuis ton téléphone.
+
+*Je n'y connais rien en montage.*
+C'est fait pour toi : tu décris ce que tu veux avec des phrases simples, Claude s'occupe de la technique.
+
+*Comment je reçois le pack ?*
+Tout de suite après l'achat : le guide et le kit en PDF à télécharger, et le lien de la version Notion.
+
+**Bouton :** Je prends le pack
+
+---
+
+## FICHE 2 · LE GUIDE SEUL
+
+**Titre du produit :**
+Guide « Montage express avec Claude »
+
+**Prix :** 19 €
+
+**Sous-titre (1 ligne) :**
+Monte tes vidéos TikTok avec Claude, en facecam ou en faceless, sans logiciel de montage.
+
+**Description :**
+
+Le guide qui m'a fait gagner des heures chaque semaine. De ta vidéo brute à une vidéo prête à publier, avec Claude.
+
+**Dans le guide (PDF, 40 pages) :**
+- Ta première vidéo montée en 15 minutes, pas à pas
+- Ton espace de montage dans Claude, prêt à réutiliser
+- 26 types de montage illustrés, avec la phrase à envoyer pour chacun
+- Les carrousels 3D : 6 styles expliqués
+- Le son : voix, musique, bruitages
+- Mes vraies vidéos faceless décortiquées
+- Les solutions quand un montage ne te plaît pas
+
+Toutes les phrases sont dans le guide, prêtes à copier.
+
+👉 **Tu veux aller encore plus vite ?** Le pack ajoute le kit copier-coller sur Notion (84 phrases rangées par situation, un bouton de copie sur chaque), 5 fiches d'ambiance dont mes styles Moka et Poudre, et 24 hooks. Pour seulement 10 € de plus pendant le lancement.
+
+**Bouton :** Je veux le guide
+
+---
+
+## Notes pour toi (à ne pas publier)
+
+- **Livrer la version Notion :**
+  1. Dans Notion sur ordinateur, clique sur « Importer », choisis « Texte et Markdown », puis sélectionne `kit-copier-coller.md`.
+  2. Clique sur « Partager », puis « Publier ». Active l'option qui autorise la duplication comme modèle.
+  3. Mets ce lien dans le message de livraison Beacons du pack, avec les deux PDF.
+- **Mises à jour gratuites :** promets-les seulement si tu peux les envoyer. Avec la page Notion, c'est automatique : tu modifies la page et tous les acheteurs voient la nouvelle version. Pour le PDF, renvoie un e-mail aux acheteurs depuis Beacons.
+- **Fin du lancement :** annonce une date limite (par exemple 7 jours), puis passe le pack à 39 €.
+- **Codes couleur Poudre :** dans la fiche, j'ai mis un rose poudré (#F4D6DC) et un fuchsia (#D6337F) estimés à partir de tes captures. Remplace-les par tes codes exacts si tu les as.
+- **Le guide seul** contient toujours toutes les phrases, ce qui le rend complet à 19 €. Le pack vend le confort (rangement, copie en un geste sur téléphone) et les bonus.
