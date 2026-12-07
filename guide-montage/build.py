@@ -54,7 +54,7 @@ def facecam():
     </ul></div></div>
   <h2>La recette de montage facecam</h2>
   <p>Ces quatre types de montage (détaillés au chapitre 07) suffisent à rendre une vidéo parlée dynamique :</p>
-  <div class="chips"><span>Jump cut</span><span>Zoom punch-in</span><span>Sous-titres karaoké</span><span>Mots qui pop</span></div>
+  <div class="chips"><span>Jump cut</span><span>Zoom éclair</span><span>Sous-titres karaoké</span><span>Mot géant</span></div>
   ''' + phone_settings() + '''
   <div class="note"><h3>Sous-titres et visage</h3><p>Demande toujours des sous-titres placés au niveau du menton : ils restent lisibles sans jamais cacher ton visage ni tes expressions.</p></div>''')
     return a + b
@@ -133,7 +133,7 @@ def sound_layers():
     voice = [3, 8, 14, 10, 16, 6, 2, 2, 12, 15, 9, 13, 7, 3, 2, 2, 10, 14, 11, 6, 15, 9, 4, 2, 2, 2, 2, 2]
     music = [10 if v <= 3 else 4 for v in voice]
     sfx = ""
-    for x, label in [(48, "pop"), (92, "whoosh"), (118, "clic")]:
+    for x, label in [(48, "tic"), (92, "souffle"), (118, "ding")]:
         sfx += f'<circle cx="{x}" cy="108" r="4.5" fill="{I.CORAL}"/><text x="{x}" y="122" font-size="5" text-anchor="middle" fill="{I.INK}" font-family="Inter">{label}</text>'
     lab = lambda y, t: f'<text x="0" y="{y+3}" font-size="7" font-weight="700" fill="{I.INK}" font-family="Inter">{t}</text>'
     return (f'<svg viewBox="-2 0 150 135" width="100mm" style="display:block;margin:0 auto" xmlns="http://www.w3.org/2000/svg">'
@@ -171,13 +171,32 @@ les réseaux sociaux, sans saturation. Dis-moi ce que tu as corrigé.</div>
     <div class="card"><span class="tag">Dans le fichier</span><p><b>Fournis ta propre musique</b>, avec une licence qui autorise l'usage commercial. Jamais un titre connu téléchargé sur internet : ta vidéo pourrait être rendue muette.</p></div>
   </div>
   <div class="prompt">Ajoute ce morceau en fond. Il doit rester nettement plus bas que ma voix,
-remonter légèrement quand je ne parle pas, et démarrer et finir en fondu.</div>
+remonter légèrement quand je ne parle pas, et arriver puis partir progressivement.</div>
   <h2>Les bruitages, créés pour toi</h2>
-  <p>Claude peut fabriquer des petits sons simples directement avec du code : un « pop », un « clic », un souffle. Ils sont générés spécialement pour ta vidéo, donc aucune question de droits ne se pose.</p>
+  <p>Claude peut fabriquer des petits sons simples directement avec du code : un petit « tic », un « ding » léger, un souffle. Ils sont générés spécialement pour ta vidéo, donc aucune question de droits ne se pose.</p>
   <div class="prompt">Crée toi-même des bruitages discrets, générés par code :
-un « pop » doux quand un mot apparaît en grand, un souffle léger sur
+un son bref et doux quand un mot apparaît en grand, un souffle léger sur
 les transitions. Maximum un bruitage toutes les 4 à 5 secondes.</div>''')
     return a + b
+
+
+def diagnostic():
+    rows = [
+        ("L'image est trop sombre", "Éclaircis légèrement la vidéo et ravive les couleurs, sans rendre la peau orange."),
+        ("Le recadrage me coupe la tête", "Recadre en suivant mon visage, pour qu'il reste entier dans l'image du début à la fin."),
+        ("Il y a trop d'effets", "Retire la moitié des effets. Garde seulement ceux qui soulignent [le chiffre et le résultat]."),
+        ("La fin tombe d'un coup", "Termine plus en douceur : la dernière image reste [1] seconde, avec mon appel à l'action."),
+        ("Un texte cache mon produit", "À [0:09], déplace le texte pour qu'il ne recouvre plus le produit."),
+        ("Les couleurs ne sont pas fidèles", "Le [rose] de mon produit paraît [orange] : corrige la teinte pour coller à cette photo."),
+        ("Ma voix baisse par moments", "Égalise ma voix : le passage de [0:15] à [0:20] est plus faible que le reste."),
+        ("L'image saccade", "La vidéo saccade vers [0:07] : vérifie la cadence et réexporte en 30 images par seconde."),
+    ]
+    trs = "".join(f'<tr><td>{a}</td><td style="font-family:\'JetBrains Mono\',monospace;font-size:8.4pt">{b}</td></tr>' for a, b in rows)
+    return page(kicker("11", "Acte III · Monter · Diagnostic express") + f'''
+  <h1>Le diagnostic <span class="hl">express</span></h1>
+  <p class="lead">Repère ce qui cloche dans la colonne de gauche, puis envoie la phrase de droite. Remplace ce qui est entre crochets par ton cas.</p>
+  <table><tr><th>Ce que tu remarques</th><th>Ce que tu envoies à Claude</th></tr>{trs}</table>
+  <div class="note"><h3>Plusieurs soucis à la fois ?</h3><p>Regroupe-les dans un seul message, en commençant par le plus important. Si la réponse en oublie un, renvoie simplement la ligne concernée.</p></div>''')
 
 
 def decoder():
@@ -216,7 +235,7 @@ def types():
     T = [tcard(i + 1, t) for i, t in enumerate(I.TYPES)]
     lab = "Acte II · Créer · Les types de montage"
     out = page(kicker("07", "Acte II · Créer · Le cœur du guide") + '''
-  <h1>Les 16 types <span class="hl">de montage</span></h1>
+  <h1>Les 26 types <span class="hl">de montage</span></h1>
   <p class="lead">Voici tous les styles de montage que tu peux demander à Claude. Pour chacun : à quoi il ressemble, quand l'utiliser, et la phrase exacte à ajouter à ton message de montage.</p>
   <div class="grid3" style="margin-bottom:5mm">
     <div class="card"><span class="tag">Facecam</span><p>Pour les vidéos où tu parles face caméra.</p></div>
@@ -224,17 +243,21 @@ def types():
     <div class="card"><span class="tag">Les deux</span><p>Fonctionne quel que soit ton format.</p></div>
   </div>
   <div class="tgrid">''' + "".join(T[0:2]) + '''</div>
-  <div class="note" style="margin-top:5mm"><h3>La règle d'or</h3><p>Trois ou quatre types par vidéo, pas plus. Un montage qui en fait trop fatigue autant qu'un montage trop plat.</p></div>''')
-    for k in (2, 6, 10):
+  <div class="note" style="margin-top:5mm"><h3>Le bon dosage</h3><p>Trois ou quatre types par vidéo, pas plus. Un montage qui en fait trop fatigue autant qu'un montage trop plat.</p></div>''')
+    for k in range(2, 26, 4):
         out += page(kicker("07", lab) + f'<div class="tgrid">{"".join(T[k:k+4])}</div>')
-    out += page(kicker("07", lab) + f'<div class="tgrid">{"".join(T[14:16])}</div>' + '''
-  <h2>Les combinaisons gagnantes</h2>
+    out += page(kicker("07", lab) + '''
+  <h1>Les combinaisons <span class="hl">gagnantes</span></h1>
+  <p class="lead">Tu n'as pas besoin de tout connaître par cœur. Pars d'une de ces six recettes, puis ajuste selon ta vidéo.</p>
   <div class="combo">
-    <div class="card"><span class="tag">Conseil face caméra</span><p>Jump cut + zoom punch-in + sous-titres karaoké + mots qui pop.</p></div>
-    <div class="card"><span class="tag">Démo de produit</span><p>Hook avant / après + accéléré + B-roll + barre de progression.</p></div>
+    <div class="card"><span class="tag">Conseil face caméra</span><p>Jump cut + zoom éclair + sous-titres karaoké + mot géant.</p></div>
+    <div class="card"><span class="tag">Démo de produit</span><p>Hook avant / après + accéléré + B-roll + trait de lecture.</p></div>
     <div class="card"><span class="tag">Tutoriel</span><p>Image dans l'image + zoom de tuto + pause et annotations.</p></div>
-    <div class="card"><span class="tag">Vidéo inspirante</span><p>Texte à l'écran + cartes animées + transition swipe entre les parties.</p></div>
-  </div>''')
+    <div class="card"><span class="tag">Vidéo inspirante</span><p>Texte tapé en direct + cartes animées + transition swipe entre les parties.</p></div>
+    <div class="card"><span class="tag">Coulisses & quotidien</span><p>Format cinéma + glissement panoramique + raccord sur le geste.</p></div>
+    <div class="card"><span class="tag">Preuve & résultats</span><p>Capture qui défile + anneau de score + couleur isolée sur le produit.</p></div>
+  </div>
+  <div class="dark" style="margin-top:6mm"><h3>Crée ta propre recette</h3><p>Quand une combinaison marche bien sur une vidéo, donne-lui un nom et ajoute-la à ta fiche de style. La fois suivante, il te suffira d'écrire : <i>« Monte avec ma recette Coulisses. »</i></p></div>''')
     return out
 
 
@@ -243,7 +266,7 @@ def main():
     html = (src.replace("{{CHAPITRES_05_06_07}}", facecam() + faceless() + types())
             .replace("{{CHARTE_EXPRESS}}", charte_express())
             .replace("{{CHAPITRE_SON}}", chapitre_son())
-            .replace("{{DECODER}}", decoder()))
+            .replace("{{DECODER}}", diagnostic() + decoder()))
     (HERE / "guide.html").write_text(html)
     subprocess.run(["node", str(HERE / "render.js")], check=True)
 
