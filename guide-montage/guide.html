@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Le studio dans ta poche : monte tes vidéos TikTok avec Claude</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  :root{
+    --ink:#161215; --paper:#FBF8F2; --sun:#E9B949; --sun-l:#FBF0D3;
+    --coral:#E0603F; --muted:#6A6266; --line:#E6DFD3; --white:#fff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--paper);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{font-family:Inter,system-ui,sans-serif;color:var(--ink);font-size:10.6pt;line-height:1.55}
+  .page{width:210mm;height:297mm;padding:20mm 19mm 22mm;position:relative;overflow:hidden;page-break-after:always;background:var(--paper)}
+  .page:last-child{page-break-after:auto}
+  h1,h2,h3,.display{font-family:"Bricolage Grotesque",Inter,sans-serif;letter-spacing:-.02em}
+  .kicker{display:flex;align-items:center;gap:10px;font-weight:600;font-size:8.5pt;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6mm}
+  .num{font-family:"Bricolage Grotesque";font-weight:800;font-size:9pt;background:var(--ink);color:var(--sun);border-radius:6px;padding:2px 8px;letter-spacing:.04em}
+  h1{font-size:30pt;line-height:1.02;font-weight:800;margin-bottom:5mm}
+  h1 .hl{background:linear-gradient(transparent 58%,var(--sun) 58%,var(--sun) 92%,transparent 92%);padding:0 2px}
+  h2{font-size:15pt;font-weight:800;margin:6mm 0 3mm}
+  h3{font-size:11.5pt;font-weight:600;margin-bottom:1.5mm}
+  p{margin-bottom:3mm}
+  .lead{font-size:12pt;line-height:1.5;color:#2c2629;margin-bottom:5mm}
+  .muted{color:var(--muted)}
+  b,strong{font-weight:600}
+  .foot{position:absolute;left:19mm;right:19mm;bottom:10mm;display:flex;justify-content:space-between;font-size:7.5pt;letter-spacing:.12em;text-transform:uppercase;color:#9a9195;border-top:1px solid var(--line);padding-top:3mm}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:4mm}
+  .grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm}
+  .card{background:var(--white);border:1.5px solid var(--ink);border-radius:12px;padding:4.5mm 5mm;box-shadow:3px 3px 0 var(--ink)}
+  .card p{margin:0;font-size:9.8pt}
+  .card .tag{display:inline-block;font-size:7.5pt;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--sun-l);border-radius:20px;padding:1px 8px;margin-bottom:2mm}
+  .note{border-left:5px solid var(--sun);background:var(--sun-l);padding:4mm 5mm;border-radius:0 10px 10px 0;margin:5mm 0}
+  .note.coral{border-color:var(--coral);background:#FBE6DF}
+  .note h3{margin-bottom:1mm}
+  .note p{margin:0}
+  .dark{background:var(--ink);color:#F4EEE6;border-radius:14px;padding:5mm 6mm;margin:5mm 0}
+  .dark h3{color:var(--sun)}
+  .dark p{margin:0}
+  .prompt{background:var(--ink);color:#F4EEE6;border-radius:12px;padding:5mm 6mm 5mm;margin:3mm 0 4mm;font-family:"JetBrains Mono",monospace;font-size:8.6pt;line-height:1.6;white-space:pre-wrap;position:relative}
+  .prompt::before{content:"À COPIER-COLLER";position:absolute;top:-2.6mm;left:5mm;background:var(--sun);color:var(--ink);font-family:Inter;font-weight:700;font-size:6.8pt;letter-spacing:.12em;padding:1px 8px;border-radius:20px}
+  .prompt .f{color:var(--sun)}
+  table{width:100%;border-collapse:collapse;font-size:9.6pt;margin:2mm 0 4mm}
+  th{text-align:left;font-size:7.8pt;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:2mm 3mm;border-bottom:2px solid var(--ink)}
+  td{padding:2.4mm 3mm;border-bottom:1px solid var(--line);vertical-align:top}
+  td:first-child{font-weight:600;white-space:nowrap}
+  ul.clean{list-style:none}
+  ul.clean li{padding-left:7mm;position:relative;margin-bottom:2mm}
+  ul.clean li::before{content:"";position:absolute;left:0;top:.5em;width:3.2mm;height:3.2mm;background:var(--sun);border-radius:50%}
+  ul.check li::before{border-radius:3px;background:var(--white);border:1.6px solid var(--ink);top:.35em}
+  ol.steps{list-style:none;counter-reset:s}
+  ol.steps li{counter-increment:s;padding-left:10mm;position:relative;margin-bottom:3mm}
+  ol.steps li::before{content:counter(s);position:absolute;left:0;top:-.5mm;width:6.5mm;height:6.5mm;border-radius:50%;background:var(--sun);font-family:"Bricolage Grotesque";font-weight:800;font-size:9pt;display:flex;align-items:center;justify-content:center}
+  .flow{display:flex;gap:2mm;align-items:stretch;margin:4mm 0 2mm}
+  .flow div{flex:1;background:var(--white);border:1.5px solid var(--ink);border-radius:10px;padding:3mm;text-align:center;font-size:8.8pt}
+  .flow div b{display:block;font-family:"Bricolage Grotesque";font-size:11pt;font-weight:800}
+  .flow i{align-self:center;font-style:normal;font-weight:800}
+  /* cover */
+  .cover{background:var(--ink);color:#F4EEE6;display:flex;flex-direction:column;justify-content:space-between}
+  .cover .top{display:flex;justify-content:space-between;font-size:8pt;letter-spacing:.16em;text-transform:uppercase;color:#bfb5ad}
+  .cover h1{font-size:54pt;line-height:.95;color:#F4EEE6;margin:0 0 7mm}
+  .cover h1 span{color:var(--sun)}
+  .cover .sub{font-size:14pt;line-height:1.45;max-width:150mm;color:#e2d9cf}
+  .phone{width:44mm;height:84mm;border:2.5px solid var(--sun);border-radius:9mm;position:relative;margin-bottom:8mm}
+  .phone::before{content:"";position:absolute;top:4mm;left:50%;transform:translateX(-50%);width:12mm;height:2mm;border-radius:2mm;background:var(--sun)}
+  .phone .cap{position:absolute;left:4mm;right:4mm;bottom:22mm;text-align:center;font-family:"Bricolage Grotesque";font-weight:800;font-size:13pt;line-height:1.1}
+  .phone .cap em{font-style:normal;background:var(--sun);color:var(--ink);padding:0 3px;border-radius:3px}
+  .phone .play{position:absolute;top:34%;left:50%;transform:translate(-50%,-50%);width:0;height:0;border-left:12mm solid var(--sun);border-top:7mm solid transparent;border-bottom:7mm solid transparent}
+  .pills{display:flex;gap:3mm;flex-wrap:wrap}
+  .pills span{border:1.5px solid var(--sun);color:var(--sun);border-radius:30px;padding:1.5mm 5mm;font-weight:600;font-size:9.5pt}
+  /* toc */
+  .act{margin-bottom:6mm}
+  .act .acth{font-family:"Bricolage Grotesque";font-weight:800;font-size:11pt;display:flex;gap:3mm;align-items:center;margin-bottom:2mm}
+  .act .acth span{background:var(--sun);border-radius:6px;padding:0 7px;font-size:8.5pt;letter-spacing:.08em}
+  .toc-row{display:grid;grid-template-columns:13mm 1fr auto;padding:2.6mm 0;border-bottom:1px solid var(--line);align-items:baseline}
+  .toc-row .n{font-family:"Bricolage Grotesque";font-weight:800;font-size:13pt}
+  .toc-row .d{font-size:8pt;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .toc-row .t small{display:block;color:var(--muted);font-size:8.8pt}
+  /* hooks */
+  .hook{display:grid;grid-template-columns:8mm 1fr;gap:3mm;padding:2.6mm 0;border-bottom:1px solid var(--line)}
+  .hook .n{font-family:"Bricolage Grotesque";font-weight:800;font-size:14pt;color:var(--coral);line-height:1.1}
+  .hook p{margin:0;font-size:9.6pt}
+  .hook q{font-style:italic;color:#3a3236}
+  /* safe zone */
+  .safe{display:grid;grid-template-columns:52mm 1fr;gap:7mm;align-items:center;margin-top:4mm}
+  .screen{width:52mm;height:92mm;border:2px solid var(--ink);border-radius:6mm;position:relative;background:#fff;overflow:hidden}
+  .screen .z{position:absolute;background:repeating-linear-gradient(45deg,#FBE6DF,#FBE6DF 4px,#fff 4px,#fff 8px);font-size:6.5pt;font-weight:700;color:var(--coral);display:flex;align-items:center;justify-content:center;text-align:center}
+  .screen .ok{position:absolute;top:13%;left:6%;right:20%;bottom:26%;border:2px dashed var(--ink);border-radius:3mm;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:8pt;background:var(--sun-l)}
+  .qa{padding:3mm 0;border-bottom:1px solid var(--line)}
+  .qa h3{font-size:10.6pt;margin-bottom:1mm}
+  .qa p{margin:0;font-size:9.6pt}
+  .fill{display:inline-block;min-width:38mm;border-bottom:1.5px solid var(--ink)}
+</style>
+</head>
+<body>
+
+<!-- ========== COUVERTURE ========== -->
+<section class="page cover">
+  <div class="top"><span>Guide pratique</span><span>Édition 2026</span></div>
+  <div>
+    <div class="phone"><div class="play"></div><div class="cap">Monté par <em>Claude</em> en 5 min</div></div>
+    <h1>Le studio<br>dans ta <span>poche.</span></h1>
+    <p class="sub">Monte tes vidéos TikTok avec Claude, en facecam ou en faceless. De ta vidéo brute à une vidéo prête à publier, sans logiciel de montage.</p>
+  </div>
+  <div class="pills"><span>Facecam</span><span>Faceless</span><span>Prompts prêts à copier</span><span>Checklist</span></div>
+</section>
+
+<!-- ========== INTRO ========== -->
+<section class="page">
+  <div class="kicker"><span class="num">Avant tout</span>Le mot de bienvenue</div>
+  <h1>« Tu montes avec <span class="hl">quelle appli</span> ? »</h1>
+  <p class="lead">C'est la question que je reçois le plus en commentaire. Et à chaque fois, la réponse surprend : je n'ouvre ni CapCut, ni Premiere Pro. <b>Je monte mes vidéos avec Claude.</b></p>
+  <p>Je lui envoie ma vidéo brute avec un message qui explique ce que je veux. Il coupe les blancs, ajoute les sous-titres, les zooms et les textes dans mon style, puis me renvoie la vidéo terminée. Si quelque chose ne me plaît pas, je lui dis, et il corrige.</p>
+  <p>Le montage, c'est souvent ce qui fait abandonner. L'idée est là, la vidéo est filmée… puis deux heures de timeline plus tard, on n'a plus envie de rien publier. Ce guide sert à régler ce problème une bonne fois pour toutes.</p>
+  <p>Je t'y donne ma méthode complète, que tu montres ton visage ou non. Pas de jargon technique : seulement ce que je fais vraiment, dans l'ordre où je le fais.</p>
+
+  <h2>À la fin de ce guide, tu sauras :</h2>
+  <div class="grid2">
+    <div class="card"><span class="tag">Préparer</span><p>Installer ton espace de montage dans Claude et lui apprendre ton style visuel, une seule fois.</p></div>
+    <div class="card"><span class="tag">Filmer</span><p>Choisir entre facecam et faceless, et tourner des images faciles à monter avec ton téléphone.</p></div>
+    <div class="card"><span class="tag">Monter</span><p>Écrire un message de montage clair et obtenir une vidéo propre dès le premier essai.</p></div>
+    <div class="card"><span class="tag">Publier</span><p>Retoucher avec précision, vérifier les détails qui comptent et publier sans hésiter.</p></div>
+  </div>
+
+  <div class="note"><h3>Mon conseil pour lire ce guide</h3><p>Ne le lis pas d'une traite. Ouvre Claude à côté, et fais chaque étape au moment où tu la lis. Ta première vidéo sera montée avant d'arriver à la dernière page.</p></div>
+  <div class="foot"><span>Le studio dans ta poche</span><span>2</span></div>
+</section>
+
+<!-- ========== SOMMAIRE ========== -->
+<section class="page">
+  <div class="kicker"><span class="num">Sommaire</span>Trois actes, dix chapitres</div>
+  <h1>Ton parcours, <span class="hl">acte par acte</span></h1>
+
+  <div class="act">
+    <div class="acth"><span>ACTE I</span>Préparer, une seule fois</div>
+    <div class="toc-row"><span class="n">01</span><span class="t">Comment Claude monte une vidéo<small>Ce qu'il sait faire, et ce que tu dois lui fournir</small></span><span class="d">4 min</span></div>
+    <div class="toc-row"><span class="n">02</span><span class="t">Ton espace de montage<small>Les réglages et ton projet « Studio »</small></span><span class="d">10 min</span></div>
+    <div class="toc-row"><span class="n">03</span><span class="t">Ta fiche de style<small>Pour que toutes tes vidéos se ressemblent</small></span><span class="d">15 min</span></div>
+  </div>
+  <div class="act">
+    <div class="acth"><span>ACTE II</span>Créer ton contenu</div>
+    <div class="toc-row"><span class="n">04</span><span class="t">Facecam ou faceless ?<small>Choisir le format qui te ressemble</small></span><span class="d">3 min</span></div>
+    <div class="toc-row"><span class="n">05</span><span class="t">La méthode facecam<small>Formats, tournage, montage</small></span><span class="d">À lire</span></div>
+    <div class="toc-row"><span class="n">06</span><span class="t">La méthode faceless<small>Formats, tournage, voix off</small></span><span class="d">À lire</span></div>
+    <div class="toc-row"><span class="n">07</span><span class="t">Ton hook en 2 secondes<small>8 formules qui retiennent le scroll</small></span><span class="d">À garder</span></div>
+  </div>
+  <div class="act">
+    <div class="acth"><span>ACTE III</span>Monter et publier</div>
+    <div class="toc-row"><span class="n">08</span><span class="t">Le message de montage<small>Mes trois modèles à copier-coller</small></span><span class="d">5 min / vidéo</span></div>
+    <div class="toc-row"><span class="n">09</span><span class="t">Retoucher comme une pro<small>Le vocabulaire qui fait gagner du temps</small></span><span class="d">À la demande</span></div>
+    <div class="toc-row"><span class="n">10</span><span class="t">Avant de publier<small>La checklist et la zone de sécurité TikTok</small></span><span class="d">2 min</span></div>
+    <div class="toc-row"><span class="n">+</span><span class="t">Dépannage<small>Quand ça ne se passe pas comme prévu</small></span><span class="d">Au besoin</span></div>
+  </div>
+  <div class="foot"><span>Le studio dans ta poche</span><span>3</span></div>
+</section>
+
+<!-- ========== 01 ========== -->
+<section class="page">
+  <div class="kicker"><span class="num">01</span>Acte I · Préparer</div>
+  <h1>Comment Claude <span class="hl">monte une vidéo</span></h1>
+  <p class="lead">Imagine un monteur à qui tu envoies tes rushes par message. Tu lui expliques ce que tu veux, il travaille, il te renvoie la vidéo. C'est exactement ça, sauf que ton monteur répond en quelques minutes.</p>
+  <p>Concrètement, quand tu envoies un fichier vidéo, Claude le traite dans un espace de travail sécurisé en ligne, avec des outils de montage spécialisés. Ton téléphone ou ton ordinateur ne sert qu'à envoyer la vidéo brute et à récupérer la vidéo finie.</p>
+
+  <div class="flow">
+    <div><b>Rush</b>Tu filmes</div><i>→</i>
+    <div><b>Brief</b>Tu écris ce que tu veux</div><i>→</i>
+    <div><b>Montage</b>Claude travaille</div><i>→</i>
+    <div><b>Retouche</b>Tu ajustes</div><i>→</i>
+    <div><b>Post</b>Tu publies</div>
+  </div>
+
+  <h2>Ce que Claude fait très bien</h2>
+  <div class="grid2">
+    <ul class="clean">
+      <li>Couper les silences et les ratés</li>
+      <li>Ajouter des sous-titres animés</li>
+      <li>Placer des zooms et des textes à l'écran</li>
+      <li>Recadrer ta vidéo en vertical 9:16</li>
+    </ul>
+    <ul class="clean">
+      <li>Assembler plusieurs plans dans l'ordre</li>
+      <li>Ajouter la musique que tu lui fournis</li>
+      <li>Équilibrer le volume voix / musique</li>
+      <li>Respecter tes couleurs et tes polices</li>
+    </ul>
+  </div>
+
+  <h2>Ce qu'il faut lui fournir</h2>
+  <table>
+    <tr><th>Élément</th><th>Pourquoi</th></tr>
+    <tr><td>Tes vidéos et ta voix</td><td>Claude monte ce que tu lui donnes : il ne filme pas à ta place.</td></tr>
+    <tr><td>Ta musique</td><td>Choisis-la toi-même. Pour TikTok, l'idéal reste souvent d'ajouter un son tendance directement dans l'appli au moment de publier.</td></tr>
+    <tr><td>Des indications claires</td><td>Il ne devine pas l'émotion d'un plan. Plus ton message est précis, meilleur est le premier montage.</td></tr>
+  </table>
+
+  <div class="note"><h3>Ce qu'il te faut</h3><p>Un abonnement Claude payant (Pro suffit), ton téléphone pour filmer en vertical, et un navigateur pour les réglages du chapitre 02. C'est tout : rien à installer, aucun autre logiciel.</p></div>
+  <div class="foot"><span>Le studio dans ta poche</span><span>4</span></div>
+</section>
+
+<!-- ========== 02 ========== -->
+<section class="page">
+  <div class="kicker"><span class="num">02</span>Acte I · Préparer · 10 min, une seule fois</div>
+  <h1>Ton espace <span class="hl">de montage</span></h1>
+  <p class="lead">Trois choses à préparer une seule fois. Ensuite, monter une vidéo se résume à déposer un fichier et envoyer un message.</p>
+
+  <h2>A · Autoriser Claude à créer des fichiers</h2>
+  <ol class="steps">
+    <li>Sur <b>claude.ai</b>, depuis un navigateur, ouvre tes <b>Paramètres</b>.</li>
+    <li>Cherche la section des <b>capacités</b> de Claude.</li>
+    <li>Active l'option d'<b>exécution de code et de création de fichiers</b>. C'est elle qui permet à Claude de manipuler ta vidéo et de te renvoyer un fichier.</li>
+  </ol>
+
+  <h2>B · Créer ton projet « Studio vidéo »</h2>
+  <p>Un projet, c'est un dossier dans Claude qui garde tes instructions en mémoire. Sans lui, tu devrais réexpliquer ton style à chaque vidéo.</p>
+  <ol class="steps">
+    <li>Dans le menu de gauche, ouvre <b>Projets</b> et crée un nouveau projet nommé <b>Studio vidéo</b>.</li>
+    <li>Dans les <b>instructions du projet</b>, colle ta fiche de style (on la crée au chapitre 03).</li>
+    <li>Pour chaque nouvelle vidéo, ouvre une <b>nouvelle conversation dans ce projet</b>. Une vidéo par conversation : c'est plus clair pour toi comme pour Claude.</li>
+  </ol>
+
+  <h2>C · Les sous-titres automatiques (optionnel)</h2>
+  <p style="margin-bottom:0">Pour écrire tes sous-titres au mot près, Claude a besoin de télécharger un outil de transcription de la voix. Si les sous-titres ne fonctionnent pas, regarde dans les mêmes paramètres s'il existe une option d'<b>accès réseau</b> ou de <b>domaines autorisés</b>, et demande à Claude quels domaines ajouter pour l'outil qu'il veut utiliser.</p>
+
+  <div class="dark"><h3>Le plan B qui marche toujours</h3><p>Colle ton script dans le message de montage. Claude s'en sert comme texte des sous-titres, et tu n'as plus besoin de transcription automatique. En bonus, tu n'as aucune faute d'orthographe.</p></div>
+
+  <div class="note coral" style="margin-bottom:0"><h3>Attention au poids des fichiers</h3><p>Une vidéo trop lourde peut être refusée à l'envoi. Filme en 1080p plutôt qu'en 4K, et pour une vidéo longue, envoie plusieurs morceaux et demande à Claude de les assembler.</p></div>
+  <div class="foot"><span>Le studio dans ta poche</span><span>5</span></div>
+</section>
+
+<!-- ========== 03 ========== -->
+<section class="page">
+  <div class="kicker"><span class="num">03</span>Acte I · Préparer · 15 min, une seule fois</div>
+  <h1>Ta fiche <span class="hl">de style</span></h1>
+  <p class="lead">Les comptes qui marchent ont une identité qu'on reconnaît en une seconde. Ta fiche de style, c'est ce qui permet à Claude de reproduire la tienne sur chaque vidéo, sans que tu aies à la réexpliquer.</p>
+  <p>Remplis ce modèle, puis colle-le dans les instructions de ton projet <b>Studio vidéo</b>.</p>
+
+  <div class="prompt">Tu es mon monteur vidéo pour TikTok. Applique toujours ce style :
+
+FORMAT : vertical 9:16, 1080×1920, 30 images/seconde.
+COULEURS : principale <span class="f">[ex : #161215]</span>, accent <span class="f">[ex : #E9B949]</span>, fond <span class="f">[ex : #FBF8F2]</span>.
+POLICES : titres <span class="f">[ex : une police grasse et arrondie]</span>, sous-titres <span class="f">[ex : une police sans empattement très lisible]</span>.
+SOUS-TITRES : 1 à 3 mots à la fois, centrés au milieu de l'écran, en gras, avec le mot prononcé surligné dans ma couleur d'accent.
+RYTHME : coupe tous les silences de plus de 0,3 seconde et les phrases ratées. Garde un rythme rapide.
+EFFETS AUTORISÉS : <span class="f">[ex : zoom léger sur les phrases clés, texte qui apparaît sur les chiffres]</span>.
+INTERDITS : <span class="f">[ex : transitions tournoyantes, emojis animés, plus de 2 couleurs à l'écran]</span>.
+FIN DE VIDÉO : <span class="f">[ex : écran final « Lien en bio » pendant 1,5 seconde]</span>.
+
+Avant chaque montage, résume en 3 lignes ce que tu vas faire. Après chaque montage, dis-moi ce que tu as coupé.</div>
+
+  <h2>Pour bien la remplir</h2>
+  <div class="grid3">
+    <div class="card"><span class="tag">Couleurs</span><p>Deux couleurs et un fond, pas plus. Reprends celles de ta bio, de tes produits ou de ta photo de profil.</p></div>
+    <div class="card"><span class="tag">Sous-titres</span><p>C'est l'élément le plus visible de tes vidéos. Choisis lisibilité d'abord, originalité ensuite.</p></div>
+    <div class="card"><span class="tag">Interdits</span><p>Ce que tu ne veux pas compte autant que ce que tu veux. Ça évite les effets « gadget ».</p></div>
+  </div>
+
+  <div class="note"><h3>L'astuce qui fait gagner du temps</h3><p>Avant ton premier montage, demande à Claude : <i>« Crée une image de test 1080×1920 qui montre mes sous-titres et mes textes dans mon style. »</i> Tu valides le look sur une image, avant de lancer une vidéo entière.</p></div>
+  <div class="foot"><span>Le studio dans ta poche</span><span>6</span></div>
+</section>
+
+<!-- ========== 04 ========== -->
+<section class="page">
+  <div class="kicker"><span class="num">04</span>Acte II · Créer</div>
+  <h1>Facecam <span class="hl">ou faceless</span> ?</h1>
+  <p class="lead">Il n'y a pas de bon ou de mauvais choix. Il y a celui que tu pourras tenir sur la durée. Le meilleur format, c'est celui qui te permet de publier régulièrement.</p>
+
+  <table>
+    <tr><th></th><th>Facecam</th><th>Faceless</th></tr>
+    <tr><td>Créer la confiance</td><td>★★★ On achète à quelqu'un qu'on « connaît »</td><td>★★ Ta voix et ton style font le travail</td></tr>
+    <tr><td>Temps de tournage</td><td>★★ Une prise, mais il faut être prête</td><td>★★★ Tu filmes quand tu veux, même décoiffée</td></tr>
+    <tr><td>Dépendance au montage</td><td>★★ Le visage porte la vidéo</td><td>★★★ Le visuel porte toute la vidéo</td></tr>
+    <tr><td>Production en série</td><td>★★ Limitée par ton énergie</td><td>★★★ Une voix off peut servir plusieurs fois</td></tr>
+    <tr><td>Vendre un produit digital</td><td>★★★ Idéal pour les témoignages et les coulisses</td><td>★★★ Idéal pour les démos et les résultats</td></tr>
+  </table>
+
+  <div class="grid2">
+    <div class="card"><span class="tag">Choisis la facecam si…</span><p>• tu es à l'aise à l'oral<br>• ta valeur, c'est ta personnalité ou ton parcours<br>• tu vends du coaching ou un accompagnement</p></div>
+    <div class="card"><span class="tag">Choisis le faceless si…</span><p>• tu n'as pas envie de te montrer<br>• tu veux publier beaucoup, vite<br>• ton produit se montre mieux qu'il ne s'explique</p></div>
+  </div>
+
+  <div class="dark"><h3>Le combo que je recommande</h3><p>Alterne. Le faceless te donne de la régularité et de la portée ; la facecam, une à deux fois par semaine, crée le lien qui fait acheter. Avec le même projet Claude et la même fiche de style, tes deux formats restent cohérents.</p></div>
+  <div class="foot"><span>Le studio dans ta poche</span><span>7</span></div>
+</section>
+
+<!-- ========== 05 ========== -->
+<section class="page">
+  <div class="kicker"><span class="num">05</span>Acte II · Créer</div>
+  <h1>La méthode <span class="hl">facecam</span></h1>
+  <p class="lead">En facecam, ton visage capte l'attention. Le rôle du montage, c'est d'enlever tout ce qui la fait retomber : les blancs, les hésitations, les plans fixes trop longs.</p>
+
+  <h2>Quatre formats qui marchent</h2>
+  <div class="grid2">
+    <div class="card"><span class="tag">Face caméra</span><p>Tu parles directement à l'objectif. Parfait pour les conseils, le storytelling et les avis.</p></div>
+    <div class="card"><span class="tag">Écran vert</span><p>Toi en petit, devant une capture d'écran, un commentaire ou un résultat. Parfait pour les preuves.</p></div>
+    <div class="card"><span class="tag">Face + B-roll</span><p>Ta tête, entrecoupée de plans d'illustration (ton écran, ton produit, ton bureau).</p></div>
+    <div class="card"><span class="tag">Réponse à un commentaire</span><p>Tu réponds en vidéo à une question reçue. Le format qui crée le plus de proximité.</p></div>
+  </div>
+
+  <h2>Bien filmer</h2>
+  <ul class="clean check">
+    <li><b>Lumière face à toi</b> : une fenêtre devant toi, jamais derrière.</li>
+    <li><b>Téléphone à hauteur des yeux</b>, tes yeux dans le tiers supérieur de l'écran.</li>
+    <li><b>Le son d'abord</b> : une pièce calme et le téléphone proche. Le public pardonne une image moyenne, pas un son qui résonne.</li>
+    <li><b>Une seule prise.</b> Si tu te trompes, marque une pause et reprends la phrase entière. Claude gardera la bonne version.</li>
+    <li><b>Une seconde de silence</b> au début et à la fin, pour que les coupes soient propres.</li>
+  </ul>
+
+  <h2>Ce que tu demandes au montage</h2>
+  <p><b>Les jump cuts</b> (coupes entre les phrases), <b>des zooms en alternance</b> (plan normal, puis légèrement serré) pour casser l'effet plan fixe, et des <b>sous-titres placés au niveau du menton</b> pour ne jamais cacher ton visage.</p>
+  <div class="foot"><span>Le studio dans ta poche</span><span>8</span></div>
+</section>
+
+<!-- ========== 06 ========== -->
+<section class="page">
+  <div class="kicker"><span class="num">06</span>Acte II · Créer</div>
+  <h1>La méthode <span class="hl">faceless</span></h1>
+  <p class="lead">Sans visage, c'est le visuel qui retient l'attention. C'est aussi là que le montage avec Claude fait la plus grande différence.</p>
+
+  <h2 style="margin-top:2mm">Cinq formats qui marchent</h2>
+  <table>
+    <tr><th>Format</th><th>Le principe</th><th>Ce que Claude ajoute</th></tr>
+    <tr><td>Mains & produits</td><td>On voit tes mains, ton bureau, ton téléphone</td><td>Coupes rythmées, sous-titres, textes</td></tr>
+    <tr><td>Voix off + plans</td><td>Ta voix sur des plans d'ambiance de ton quotidien</td><td>Calage des plans sur la voix</td></tr>
+    <tr><td>Texte à l'écran</td><td>Une phrase forte par écran, sur un fond soigné</td><td>Mise en page et apparition des textes</td></tr>
+    <tr><td>Tuto écran</td><td>Un enregistrement de ton téléphone ou de ton ordi</td><td>Zooms sur les zones importantes</td></tr>
+    <tr><td>Motion design</td><td>Ta voix off, avec des formes et des cartes animées</td><td>Toute l'animation, dans ton style</td></tr>
+  </table>
+
+  <h2>Bien filmer</h2>
+  <ul class="clean check">
+    <li><b>Des plans courts</b> : 3 à 5 secondes chacun. Tu en filmes plus qu'il n'en faut, Claude garde les meilleurs.</li>
+    <li><b>Varie les angles</b> : vue du dessus, de profil, en gros plan. Trois angles suffisent pour une vidéo dynamique.</li>
+    <li><b>Lumière naturelle</b> de côté, et un fond rangé : c'est ce qui donne un rendu « pro ».</li>
+  </ul>
+
+  <h2>La voix off</h2>
+  <p>Enregistre-la <b>séparément</b>, avec l'app dictaphone de ton téléphone, dans une petite pièce remplie de tissus (un dressing est parfait). Parle comme à une amie, avec un peu plus d'énergie que d'habitude : le micro aplatit toujours la voix.</p>
+
+  <div class="note" style="margin-top:3mm"><h3>Le recyclage malin</h3><p>Une même voix off peut donner deux vidéos : une version « mains & produits », puis une version « texte à l'écran » quelques semaines plus tard.</p></div>
+  <div class="foot"><span>Le studio dans ta poche</span><span>9</span></div>
+</section>
+
+<!-- ========== 07 ========== -->
+<section class="page">
+  <div class="kicker"><span class="num">07</span>Acte II · Créer</div>
+  <h1>Ton hook <span class="hl">en 2 secondes</span></h1>
+  <p class="lead">Les deux premières secondes décident si on reste ou si on scrolle. Un bon hook se joue sur trois niveaux en même temps : <b>ce qu'on voit</b>, <b>ce qu'on lit</b> et <b>ce qu'on entend</b>.</p>
+
+  <div class="grid3">
+    <div class="card"><span class="tag">Visuel</span><p>Un mouvement dès la première image : une main qui entre dans le champ, un zoom, un résultat montré.</p></div>
+    <div class="card"><span class="tag">Texte</span><p>Une phrase à l'écran dès la première seconde. Beaucoup regardent sans le son.</p></div>
+    <div class="card"><span class="tag">Parlé</span><p>Ta première phrase va droit au but. Jamais de « Salut tout le monde ».</p></div>
+  </div>
+
+  <h2>8 formules à adapter</h2>
+  <div class="hook"><span class="n">1</span><p><b>Le résultat d'abord</b> · <q>Cette vidéo, je l'ai montée en 4 minutes. Sans CapCut.</q></p></div>
+  <div class="hook"><span class="n">2</span><p><b>L'erreur</b> · <q>Si tu montes encore tes vidéos à la main, tu perds des heures pour rien.</q></p></div>
+  <div class="hook"><span class="n">3</span><p><b>Le secret</b> · <q>Personne ne te dit que tu peux faire monter tes vidéos par une IA.</q></p></div>
+  <div class="hook"><span class="n">4</span><p><b>L'avant / après</b> · <q>À gauche, ma vidéo brute. À droite, ce que Claude en a fait.</q></p></div>
+  <div class="hook"><span class="n">5</span><p><b>La question directe</b> · <q>Tu sais combien de temps tu passes vraiment sur ton montage ?</q></p></div>
+  <div class="hook"><span class="n">6</span><p><b>Le chiffre précis</b> · <q>3 messages. C'est tout ce qu'il m'a fallu pour monter cette vidéo.</q></p></div>
+  <div class="hook"><span class="n">7</span><p><b>Le contre-pied</b> · <q>Arrête d'apprendre le montage. Apprends plutôt à le déléguer.</q></p></div>
+  <div class="hook"><span class="n">8</span><p><b>L'identification</b> · <q>Si tu as déjà filmé une vidéo sans jamais la publier, regarde ça.</q></p></div>
+
+  <div class="note"><h3>Fais-le écrire par Claude</h3><p>Demande : <i>« Voici mon sujet : [sujet]. Écris-moi 10 hooks de moins de 12 mots en t'inspirant de ces formules. »</i> Garde les 2 meilleurs et teste-les sur deux vidéos.</p></div>
+  <div class="foot"><span>Le studio dans ta poche</span><span>10</span></div>
+</section>
+
+<!-- ========== 08 ========== -->
+<section class="page">
+  <div class="kicker"><span class="num">08</span>Acte III · Monter · 5 min par vidéo</div>
+  <h1>Le message <span class="hl">de montage</span></h1>
+  <p class="lead">Ta fiche de style s'occupe du « comment ». Ton message de montage dit le « quoi » : le contenu de cette vidéo-là. Dépose ton fichier dans une nouvelle conversation de ton projet, puis colle le modèle qui correspond.</p>
+
+  <h3>Modèle facecam</h3>
+  <div class="prompt">Monte cette vidéo facecam en suivant ma fiche de style.
+- Coupe les silences, les hésitations et les phrases ratées (garde la dernière version).
+- Alterne plan normal et zoom léger à chaque nouvelle phrase.
+- Hook à l'écran pendant les 2 premières secondes : « <span class="f">[ton hook]</span> »
+- Sous-titres au niveau du menton. Voici mon script pour l'orthographe : <span class="f">[colle ton script]</span>
+- Durée visée : <span class="f">[ex : 30 à 45 secondes]</span>.</div>
+
+  <h3>Modèle faceless (plans + voix off)</h3>
+  <div class="prompt">Voici ma voix off et <span class="f">[nombre]</span> plans filmés. Monte une vidéo faceless dans mon style.
+- Cale les plans sur la voix : un nouveau plan à chaque idée, 3 secondes maximum par plan.
+- Commence par le plan le plus dynamique.
+- Hook à l'écran : « <span class="f">[ton hook]</span> »
+- Sous-titres au centre, avec le texte de ce script : <span class="f">[colle ton script]</span></div>
+
+  <h3>Modèle « texte à l'écran »</h3>
+  <div class="prompt">Crée une vidéo verticale de <span class="f">[durée]</span> secondes, sans tournage, avec ces phrases, une par écran :
+<span class="f">[phrase 1] / [phrase 2] / [phrase 3]…</span>
+Chaque phrase apparaît mot par mot, reste lisible au moins 2 secondes. Fond et couleurs : ma fiche de style.</div>
+  <div class="foot"><span>Le studio dans ta poche</span><span>11</span></div>
+</section>
+
+<!-- ========== 09 ========== -->
+<section class="page">
+  <div class="kicker"><span class="num">09</span>Acte III · Monter</div>
+  <h1>Retoucher <span class="hl">comme une pro</span></h1>
+  <p class="lead">Le premier montage est rarement parfait, et c'est normal. La différence entre 2 retouches et 10, c'est la précision de tes demandes.</p>
+
+  <h2>Les 3 règles d'une bonne retouche</h2>
+  <ol class="steps">
+    <li><b>Donne le moment exact.</b> « À 0:12 » plutôt que « vers le milieu ».</li>
+    <li><b>Trois changements maximum</b> par message. Au-delà, des oublis apparaissent.</li>
+    <li><b>Dis ce que tu veux, pas seulement ce qui ne va pas.</b> « Sous-titres plus gros, 20 % de plus » plutôt que « on ne voit pas bien ».</li>
+  </ol>
+
+  <h2>Le petit lexique du monteur</h2>
+  <table>
+    <tr><th>Le mot</th><th>Ce que ça veut dire</th></tr>
+    <tr><td>Jump cut</td><td>Une coupe sèche entre deux phrases, sans transition</td></tr>
+    <tr><td>Punch-in</td><td>Un zoom soudain sur le même plan, pour relancer l'attention</td></tr>
+    <tr><td>B-roll</td><td>Un plan d'illustration qui passe par-dessus ta voix</td></tr>
+    <tr><td>Ducking</td><td>La musique qui baisse automatiquement quand tu parles</td></tr>
+    <tr><td>Safe zone</td><td>La zone de l'écran que les boutons de TikTok ne cachent pas</td></tr>
+    <tr><td>Timecode</td><td>Le moment précis dans la vidéo, ex : 0:12</td></tr>
+  </table>
+
+  <h2>Exemples de messages de retouche</h2>
+  <div class="prompt">- À 0:08, coupe la phrase qui commence par « en fait ».
+- Rends le zoom de 0:15 plus doux et plus lent.
+- Mets le mot « gratuit » en couleur d'accent à 0:21.</div>
+
+  <div class="note"><h3>Un résultat qui te plaît ?</h3><p>Dis-le à Claude : <i>« Ce montage est parfait. Ajoute à ma fiche de style ce que tu as fait de différent. »</i> Tu améliores ainsi ton style à chaque vidéo.</p></div>
+  <div class="foot"><span>Le studio dans ta poche</span><span>12</span></div>
+</section>
+
+<!-- ========== 10 ========== -->
+<section class="page">
+  <div class="kicker"><span class="num">10</span>Acte III · Publier · 2 min</div>
+  <h1>Avant <span class="hl">de publier</span></h1>
+  <p class="lead">Deux minutes de vérification valent mieux qu'une vidéo supprimée une heure après. Regarde ta vidéo deux fois : une fois avec le son, une fois sans.</p>
+
+  <div class="grid2">
+    <div>
+      <h3>Le contenu</h3>
+      <ul class="clean check">
+        <li>Le hook arrive dans les 2 premières secondes</li>
+        <li>Aucun silence ni raté oublié</li>
+        <li>Les sous-titres sont sans faute</li>
+        <li>La vidéo se comprend sans le son</li>
+        <li>L'appel à l'action est clair à la fin</li>
+      </ul>
+    </div>
+    <div>
+      <h3>La technique</h3>
+      <ul class="clean check">
+        <li>Format vertical 9:16, sans bandes noires</li>
+        <li>Le son de la voix est clair, sans grésillement</li>
+        <li>La musique ne couvre pas la voix</li>
+        <li>Aucun texte n'est caché par les boutons</li>
+        <li>La vidéo est nette sur ton téléphone</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>La zone de sécurité TikTok</h2>
+  <div class="safe">
+    <div class="screen">
+      <div class="z" style="top:0;left:0;right:0;height:11%">recherche</div>
+      <div class="z" style="top:11%;right:0;width:18%;bottom:0">boutons</div>
+      <div class="z" style="bottom:0;left:0;right:18%;height:24%">pseudo · légende</div>
+      <div class="ok">Tes textes ici</div>
+    </div>
+    <div>
+      <p>L'interface de TikTok recouvre le haut, la droite et le bas de ta vidéo. Un texte placé dans ces zones sera caché par les boutons, ton pseudo ou ta légende.</p>
+      <p><b>Ajoute à ta fiche de style :</b> <i>« Place toujours les textes et les sous-titres dans la zone centrale de l'écran, jamais dans le quart inférieur ni sur le bord droit. »</i></p>
+      <p class="muted">Les proportions exactes changent selon les téléphones et les mises à jour de l'appli : garde une marge.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Le studio dans ta poche</span><span>13</span></div>
+</section>
+
+<!-- ========== DÉPANNAGE ========== -->
+<section class="page">
+  <div class="kicker"><span class="num">+</span>Dépannage</div>
+  <h1>Quand ça <span class="hl">coince</span></h1>
+  <p class="lead">La plupart des problèmes se règlent en un message. Voici les plus fréquents.</p>
+
+  <div class="qa"><h3>Ma vidéo est refusée à l'envoi.</h3><p>Elle est sûrement trop lourde. Exporte-la en 1080p, raccourcis-la, ou coupe-la en plusieurs morceaux que Claude assemblera.</p></div>
+  <div class="qa"><h3>Claude me répond qu'il ne peut pas créer de fichier.</h3><p>L'option d'exécution de code et de création de fichiers n'est pas activée. Retourne au chapitre 02, étape A.</p></div>
+  <div class="qa"><h3>Les sous-titres automatiques ne marchent pas.</h3><p>L'outil de transcription n'a pas pu être téléchargé. Utilise le plan B : colle ton script dans le message de montage.</p></div>
+  <div class="qa"><h3>Les sous-titres sont décalés par rapport à ma voix.</h3><p>Donne un repère précis : <i>« Les sous-titres ont environ une demi-seconde de retard à partir de 0:10, recale-les. »</i></p></div>
+  <div class="qa"><h3>Le montage ne respecte pas mon style.</h3><p>Vérifie que tu es bien dans une conversation de ton projet <b>Studio vidéo</b>. Sinon, Claude ne voit pas ta fiche de style.</p></div>
+  <div class="qa"><h3>La conversation devient longue et Claude s'emmêle.</h3><p>Ouvre une nouvelle conversation dans le projet, renvoie la dernière bonne version de ta vidéo et liste les retouches qui restent.</p></div>
+  <div class="qa"><h3>Le rendu met du temps.</h3><p>C'est normal sur les vidéos longues ou chargées en effets. Pour tester un style, demande d'abord les 10 premières secondes seulement.</p></div>
+
+  <div class="dark"><h3>La question magique</h3><p>Si tu bloques, demande simplement à Claude : <i>« Explique-moi ce qui s'est passé et propose-moi deux solutions. »</i> Il est le mieux placé pour diagnostiquer son propre travail.</p></div>
+  <div class="foot"><span>Le studio dans ta poche</span><span>14</span></div>
+</section>
+
+<!-- ========== FIN ========== -->
+<section class="page cover">
+  <div class="top"><span>Le mot de la fin</span><span>15</span></div>
+  <div>
+    <h1 style="font-size:40pt">Maintenant,<br><span>publie.</span></h1>
+    <p class="sub" style="margin-bottom:5mm">Ta première vidéo ne sera pas parfaite. La dixième sera bien meilleure, et la trentième te ressemblera vraiment. Ce qui fait la différence, ce n'est pas le montage : c'est la régularité.</p>
+    <p class="sub" style="margin-bottom:5mm">Avec ton studio prêt, monter une vidéo ne prend plus que quelques minutes. Il ne te reste qu'à filmer.</p>
+    <p class="sub">Et quand ta première vidéo montée avec Claude est en ligne, montre-la-moi : identifie-moi sur TikTok, je la regarderai avec plaisir.</p>
+  </div>
+  <div class="pills"><span>01 · Prépare</span><span>02 · Filme</span><span>03 · Monte</span><span>04 · Publie</span></div>
+</section>
+
+</body>
+</html>
