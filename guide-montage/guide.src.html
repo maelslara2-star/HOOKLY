@@ -245,7 +245,7 @@
   <p>Un projet, c'est un dossier dans Claude qui garde tes instructions en mémoire. Sans lui, tu devrais réexpliquer ton style à chaque vidéo.</p>
   <ol class="steps">
     <li>Dans le menu de gauche, ouvre <b>Projets</b> et crée un nouveau projet nommé <b>Studio vidéo</b>.</li>
-    <li>Dans les <b>instructions du projet</b>, colle ta fiche de style (on la crée au chapitre 03).</li>
+    <li>Dans les <b>instructions du projet</b>, colle le mode d'emploi technique de la page suivante.</li>
     <li>Pour chaque nouvelle vidéo, ouvre une <b>nouvelle conversation dans ce projet</b>. Chaque vidéo a ainsi son propre fil, plus clair pour toi comme pour Claude.</li>
   </ol>
 
@@ -258,14 +258,61 @@
   <div class="foot"><span>Le studio dans ta poche · Usage personnel · Reproduction et partage interdits</span><span class="pn"></span></div>
 </section>
 
+<!-- ========== 02 bis ========== -->
+<section class="page">
+  <div class="kicker"><span class="num">02</span>Acte I · Préparer · Le mode d'emploi technique</div>
+  <h1>Le mode d'emploi <span class="hl">de ton monteur</span></h1>
+  <p class="lead">Ta fiche de style dit à quoi tes vidéos ressemblent. Ce mode d'emploi dit à Claude comment travailler : ses outils, son ordre, ses vérifications.</p>
+  <div class="prompt" style="font-size:7.9pt;line-height:1.48">MODE D'EMPLOI · STUDIO VIDÉO
+Rôle : tu montes mes vidéos TikTok verticales. Je t'envoie des fichiers
+bruts, tu me rends une vidéo terminée à télécharger. Explique-moi les
+choses simplement, sans jargon.
+
+TA BOÎTE À OUTILS
+• Découpe, son, assemblage et export : FFmpeg, avec Python si besoin.
+• Transcription : un modèle de type Whisper, avec l'horodatage de chaque
+  mot. S'il ne peut pas être téléchargé, préviens-moi et sers-toi du
+  script que je t'envoie.
+• Polices : télécharge les fichiers des polices de ma fiche de style.
+  Si c'est impossible, propose-moi la plus proche disponible.
+• Sous-titres et textes : un fichier de sous-titres stylé incrusté par
+  FFmpeg, ou des calques image quand l'effet l'exige.
+• Bruitages : synthétise-les toi-même par code. Aucun son pris en ligne.
+
+TON DÉROULÉ, À CHAQUE VIDÉO
+1. Analyse mes fichiers (durée, format, qualité du son) et signale
+   tout problème avant de commencer.
+2. Résume ton plan de montage en 3 lignes.
+3. Nettoie le son, puis retire les blancs et les ratés, en coupant
+   toujours entre deux mots, jamais pendant.
+4. Applique ma fiche de style, puis les effets demandés.
+5. Montre-moi une planche de 4 images (ouverture, hook, milieu, fin).
+6. Exporte en 1080 × 1920, 30 images/s, MP4 (vidéo H.264, son AAC).
+
+TES CONTRÔLES AVANT DE ME RENVOYER LA VIDÉO
+• Relis chaque sous-titre, surtout les noms propres. Au moindre doute,
+  demande-moi.
+• Aucun texte dans les zones cachées par l'interface de TikTok.
+• Aucun mot tronqué, aucun silence à la fin.
+• Dis-moi en une phrase ce que tu as coupé et ce que tu as ajouté.
+
+MA FICHE DE STYLE
+<span class="f">[colle ici ta fiche du chapitre 03]</span>
+
+MES SIGNATURES ET RECETTES
+<span class="f">[à compléter au fil du temps : chapitres 07 et 11]</span></div>
+  <div class="note"><h3>Pourquoi deux blocs séparés ?</h3><p>Le mode d'emploi ne bouge presque jamais, ta fiche de style évolue avec ton compte. Séparés, tu modifies ton style sans toucher à la méthode.</p></div>
+  <div class="foot"><span>Le studio dans ta poche · Usage personnel · Reproduction et partage interdits</span><span class="pn"></span></div>
+</section>
+
 <!-- ========== 03 ========== -->
 <section class="page">
   <div class="kicker"><span class="num">03</span>Acte I · Préparer · 15 min, une seule fois</div>
   <h1>Ta fiche <span class="hl">de style</span></h1>
   <p class="lead">Les comptes qui marchent ont une identité qu'on reconnaît en une seconde. Ta fiche de style, c'est ce qui permet à Claude de reproduire la tienne sur chaque vidéo, sans que tu aies à la réexpliquer.</p>
-  <p>Remplis ce modèle, puis colle-le dans les instructions de ton projet <b>Studio vidéo</b>.</p>
+  <p>Remplis ce modèle, puis colle-le dans les instructions de ton projet, à l'emplacement <b>MA FICHE DE STYLE</b>.</p>
 
-  <div class="prompt">Tu es mon monteur vidéo pour TikTok. Applique toujours ce style :
+  <div class="prompt">Voici mon style visuel. Applique-le à chaque vidéo :
 
 FORMAT : vertical 9:16, 1080×1920, 30 images/seconde.
 COULEURS : principale <span class="f">[ex : #161215]</span>, accent <span class="f">[ex : #E9B949]</span>, fond <span class="f">[ex : #FBF8F2]</span>.
@@ -274,9 +321,7 @@ SOUS-TITRES : 1 à 3 mots à la fois, centrés au milieu de l'écran, en gras, a
 RYTHME : coupe tous les silences de plus de 0,3 seconde et les phrases ratées. Garde un rythme rapide.
 EFFETS AUTORISÉS : <span class="f">[ex : zoom léger sur les phrases clés, texte qui apparaît sur les chiffres]</span>.
 INTERDITS : <span class="f">[ex : transitions tournoyantes, emojis animés, plus de 2 couleurs à l'écran]</span>.
-FIN DE VIDÉO : <span class="f">[ex : écran final « Lien en bio » pendant 1,5 seconde]</span>.
-
-Avant chaque montage, résume en 3 lignes ce que tu vas faire. Avant le rendu complet, montre-moi une planche de 4 images (ouverture, hook, milieu, fin) pour validation. Après le montage, dis-moi ce que tu as coupé.</div>
+FIN DE VIDÉO : <span class="f">[ex : écran final « Lien en bio » pendant 1,5 seconde]</span>.</div>
 
   <h2>Pour bien la remplir</h2>
   <div class="grid3">
