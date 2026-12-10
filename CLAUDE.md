@@ -40,6 +40,21 @@ Voici mon style visuel « Moka ». Respecte-le dans chaque montage :
 ## Mes signatures et combos
 [à compléter au fil du temps : chapitres 07 et 11]
 
+### Mes deux comptes TikTok
+- **Compte faceless** (voix off, sans mon visage) : par défaut, style **Poudre Motion B+D**.
+  - Grandes cartes blanches qui montent depuis le bas, avec un zoom doux de 2 s à chaque nouvelle carte.
+  - Ma photo miroir détourée en bas à gauche (le téléphone cache mon visage).
+  - Titres sur deux niveaux : petite phrase en italique, puis MOT CLÉ en majuscules condensées fuchsia.
+  - Tampons penchés fuchsia, et passages en prune foncé pour les moments forts.
+  - Petits sous-titres dans une étiquette foncée, mot prononcé en fuchsia.
+  - Carte de fin blanche avec ma photo et l'appel à commenter.
+- **Compte facecam** (moi face caméra) : par défaut, style **Poudre Motion E+F**.
+  - Plein écran (F) pour l'accroche, les moments forts et la fin.
+  - Arche avec liseré blanc (E) pendant les explications, avec la carte au-dessus.
+- Une voix off va sur le compte faceless, une vidéo de moi sur le compte facecam, sauf si je précise autre chose.
+- Détail de toutes les versions (A à F) : `styles/poudre_motion_versions.md`.
+- À chaque vidéo, donne-moi aussi la description TikTok (texte + hashtags).
+
 ## Où ranger les fichiers
 - Les vidéos terminées vont dans `videos/`.
 - Le guide, le kit et leurs sources sont sur la branche `ccr-1b8887f3-j9bdwx`, dans `guide-montage/`.
