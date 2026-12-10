@@ -36,3 +36,9 @@ Base commune à toutes les versions :
 
 Pour commander : « Poudre Motion A », « B », « C » ou « D ».
 On peut aussi mélanger, par exemple : « B avec les tampons de A ».
+
+## Facecam (B+D avec ta vidéo)
+- **E · Arche** : ta vidéo dans une arche avec un liseré blanc, en bas. Titres, cartes et tampons au-dessus. Aperçu : `styles/facecam_BD_option2.jpg`.
+- **F · Plein écran** : ta vidéo en plein écran avec un voile rose en haut pour les titres. Les cartes passent sur le bas de l'image, et un voile prune s'ajoute pour les moments forts. Aperçu : `styles/facecam_BD_option3.jpg`.
+- **E+F** (proposé) : plein écran pour l'accroche, les moments forts et la fin ; arche pendant les explications. On passe de l'un à l'autre en douceur à chaque nouvelle carte.
+- Détourée (option 1) : seulement si tu filmes devant un mur uni. Aperçu : `styles/facecam_BD_option1.jpg`.
