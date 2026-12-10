@@ -55,6 +55,19 @@ Voici mon style visuel « Moka ». Respecte-le dans chaque montage :
 - Détail de toutes les versions (A à F) : `styles/poudre_motion_versions.md`.
 - À chaque vidéo, donne-moi aussi la description TikTok (texte + hashtags).
 
+### Mes produits (à mettre en avant selon le sujet)
+- **Canva Money** : ma masterclass à **37 €** pour créer et vendre des produits digitaux. On y apprend :
+  - à créer des e-books, des guides, des planners interactifs et des mini-applications ;
+  - à créer sa propre formation et à faire des coachings ;
+  - à créer sa boutique en ligne et à y mettre ses produits digitaux ;
+  - à faire une recherche de marché pour trouver quel produit marche ;
+  - à savoir où vendre son produit digital.
+  → À mettre en avant pour tout sujet « produits digitaux », « niche », « vendre en ligne », « Canva ».
+- **Guide « Montage express avec Claude »** : monter ses vidéos TikTok avec Claude. → Sujets montage, vidéo, IA.
+- **Hookly** : mini-application qui aide les débutantes à rédiger leur contenu (carrousels, scripts, réels, légendes). → Sujets contenu, idées de posts.
+- **Affiliation** : une formation recommandée (85 % de commission). → Sujets revenus, affiliation.
+- **Appel à l'action habituel** : « lien en bio » ou un mot-clé à écrire en commentaire.
+
 ## Où ranger les fichiers
 - Les vidéos terminées vont dans `videos/`.
 - Le guide, le kit et leurs sources sont sur la branche `ccr-1b8887f3-j9bdwx`, dans `guide-montage/`.
